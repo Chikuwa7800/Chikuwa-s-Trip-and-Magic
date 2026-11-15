@@ -1,7 +1,7 @@
 ##ティック処理
  #ヒットボックスダメージ検知
-  execute store result score @s ch_tm_bosses_hurted run data get entity @n[tag=ch_trip_and_magic_bosses_intaract] Health 100
-  execute as @e[tag=ch_trip_and_magic_bosses_intaract,scores={ch_tm_bosses_hurted=..99999}] at @s run function ch_trip_and_magic_boss:prosses/player_attack_to_boss/main
+  execute as @e[tag=ch_trip_and_magic_bosses_intaract] store result score @s ch_tm_bosses_hurted run data get entity @s Health 100
+  execute as @e[tag=ch_trip_and_magic_bosses_intaract] unless score @s ch_tm_bosses_hurted matches 100000 at @s run function ch_trip_and_magic_boss:prosses/player_attack_to_boss/main
 
  #ギヌンガ
   function ch_trip_and_magic_boss:ginga/tick

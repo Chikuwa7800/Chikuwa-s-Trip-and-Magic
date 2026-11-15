@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:item_frame",
+          "name": "minecraft:armor_stand",
           "modifier": [
             {
               "type": "minecraft:set_components",
@@ -33,7 +33,7 @@
         }
       ],
       "minecraft:entity_data": {
-        "id": "minecraft:item_frame",
+        "id": "minecraft:armor_stand",
         "HasVisualFire": false,
         "Invulnerable": true,
         "CustomName": {
@@ -44,7 +44,7 @@
           "ch_tm_magic_crafting_table_start"
         ],
         "Invisible": true,
-        "Fixed": true
+        "NoGravity": true
         }
        }
       }

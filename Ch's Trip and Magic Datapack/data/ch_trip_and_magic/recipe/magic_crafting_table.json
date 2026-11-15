@@ -21,7 +21,7 @@
     ]
   },
   "result": {
-    "id": "minecraft:item_frame",
+    "id": "minecraft:armor_stand",
     "components": {
       "minecraft:item_model":"trip_magic:magic_crafting_table",
       "minecraft:item_name": {
@@ -45,7 +45,7 @@
         }
       ],
       "minecraft:entity_data": {
-        "id": "minecraft:item_frame",
+        "id": "minecraft:armor_stand",
         "HasVisualFire": false,
         "Invulnerable": true,
         "CustomName": {
@@ -56,7 +56,7 @@
           "ch_tm_magic_crafting_table_start"
         ],
         "Invisible": true,
-        "Fixed": true
+        "NoGravity": true
       }
     },
     "count": 1

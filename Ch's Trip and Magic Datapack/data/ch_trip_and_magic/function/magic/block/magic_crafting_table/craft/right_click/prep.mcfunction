@@ -8,3 +8,9 @@ execute if entity @p[predicate=ch_trip_and_magic:magic/craft/frenzied_core] run 
 execute if entity @p[predicate=ch_trip_and_magic:magic/craft/empty_spell_book] run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/magic_book/prep
 
 execute if entity @p[predicate=ch_trip_and_magic:magic/craft/element_core_upgrade_lv1] run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_2/prep
+
+execute if entity @p[predicate=ch_trip_and_magic:magic/craft/element_core_upgrade_lv2] run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_3/prep
+
+execute if entity @p[predicate=ch_trip_and_magic:magic/craft/element_core_upgrade_lv3] run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_4/prep
+
+execute if entity @p[predicate=ch_trip_and_magic:magic/craft/element_core_upgrade_lv4] run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_5/prep
