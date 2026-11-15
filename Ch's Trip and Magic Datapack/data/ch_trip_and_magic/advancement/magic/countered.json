@@ -1,0 +1,23 @@
+{
+    "criteria": {
+        "using":{
+            "trigger": "player_hurt_entity",
+            "conditions": {
+                "damage": {
+                    "type": {
+                        "tags": [
+                            {
+                                "id": "#is_player_attack",
+                                "expected": true
+                            }
+                        ],
+                        "is_direct": true
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "ch_trip_and_magic:magic/magic_temp/fires/adure_burn/counter"
+    }
+}

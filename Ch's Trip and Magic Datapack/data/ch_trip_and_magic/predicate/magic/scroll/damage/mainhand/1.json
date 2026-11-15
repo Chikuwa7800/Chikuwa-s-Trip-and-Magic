@@ -1,0 +1,15 @@
+{
+    "type": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "slots": {
+            "weapon.mainhand": {
+                "predicates": {
+                    "damage": {
+                        "damage": 1
+                    }
+                }
+            }
+        }
+    }
+}

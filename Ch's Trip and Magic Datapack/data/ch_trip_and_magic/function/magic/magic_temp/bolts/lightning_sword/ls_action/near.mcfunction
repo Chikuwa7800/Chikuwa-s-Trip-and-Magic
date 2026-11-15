@@ -1,0 +1,3 @@
+execute positioned ~-1.5 ~-1.5 ~-1.5 as @e[type=!#ch_trip_and_magic:cannot_hurt_entities,dx=2,dy=2,dz=2] positioned ~1.5 ~1.5 ~1.5 run function ch_trip_and_magic:magic/magic_temp/bolts/lightning_sword/ls_action/damage with entity @n[tag=ch_tm_magic_lightning_sword_shot] data
+execute positioned ~-3 ~-3 ~-3 as @e[type=!#ch_trip_and_magic:cannot_hurt_entities,dx=5,dy=5,dz=5,tag=!ch_tm_ch_attacker,tag=!ch_tm_using_shield] positioned ~3 ~3 ~3 run function ch_trip_and_magic:magic/magic_temp/bolts/lightning_sword/ls_action/near_electro
+execute positioned ~-5.5 ~-5.5 ~-5.5 as @e[type=!#ch_trip_and_magic:cannot_hurt_entities,dx=10,dy=10,dz=10,] positioned ~5.5 ~5.5 ~5.5 run playsound entity.player.attack.sweep player @s ~ ~ ~ 5 2

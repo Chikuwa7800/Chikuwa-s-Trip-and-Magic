@@ -1,0 +1,115 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:warped_fungus_on_a_stick",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+        "translate": "item.magic_staff.normal",
+        "with": [""],
+        "extra": [
+          {
+            "translate": "item.magic_staff",
+            "italic": false
+          }
+        ],
+        "italic": false
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item_lore.magic_staff",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:item_model":"trip_magic:magic_weapons/magic_staff/normal",
+      "minecraft:custom_data": {"item_type": "weapon",
+        "item_condition": [
+          "normal"
+        ],
+        "material": "emerald",
+        "weapon_type": "magic_staff",
+        "item_magic": "true"
+      },
+      "max_stack_size": 1,
+      "minecraft:rarity": "common",
+      "minecraft:weapon": {
+        "item_damage_per_attack": 0,
+        "disable_blocking_for_seconds": 0
+      },
+      "minecraft:max_damage": 1250,
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:unbreakable"
+        ]
+      },
+      "minecraft:tool": {
+        "rules": [],
+        "default_mining_speed": 1,
+        "damage_per_block": 0,
+        "can_destroy_blocks_in_creative": false
+      },
+      "minecraft:repairable": {
+        "items": [
+          "minecraft:emerald"
+        ]
+      },
+      "minecraft:repair_cost": 1,
+      "minecraft:unbreakable": {},
+      "attribute_modifiers": [
+        {
+          "id": "minecraft:temp",
+          "type": "armor",
+          "amount": 0,
+          "operation": "add_value",
+          "slot": "hand",
+          "display": {
+            "type": "override",
+            "value": {
+                  "text": "+50 ",
+          "extra": [
+            {
+              "translate": "attribute.name.mana"
+            }
+          ],
+          "color": "dark_green",
+          "italic": false
+            }
+          }
+        },
+        {
+          "id": "minecraft:temp",
+          "type": "armor_toughness",
+          "amount": 0,
+          "operation": "add_value",
+          "slot": "hand",
+          "display": {
+            "type": "override",
+            "value": {
+                  "text": "+1 ",
+          "extra": [
+            {
+              "translate": "attribute.name.mana.recovery"
+            }
+          ],
+          "color": "dark_green",
+          "italic": false
+            }
+          }
+        }
+      ]
+              }
+              }
+            ]
+            }
+          ]
+        }
+      ]
+    }

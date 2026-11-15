@@ -1,0 +1,134 @@
+{
+    "type": "any_of",
+    "terms": [
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "items": "#swords"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "items": "#axes"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "items": "#spears"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "components": {
+                                    "custom_data": {
+                                        "weapon_type": "glaive"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "components": {
+                                    "custom_data": {
+                                        "weapon_type": "knife"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "components": {
+                                    "custom_data": {
+                                        "weapon_type": "spear"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "components": {
+                                    "custom_data": {
+                                        "item_type": "craive",
+                                        "glaive": true
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

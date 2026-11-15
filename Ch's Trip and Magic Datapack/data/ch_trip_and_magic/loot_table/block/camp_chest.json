@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 10,
+      "bonus_rolls": {
+        "type": "uniform",
+        "min": 10,
+        "max": 17
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cooked_beef",
+          "weight": 2,
+          "quality": 1,
+          "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.75
+            }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:torch",
+          "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.75
+            }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.4
+            }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "ch_trip_and_magic:item/weapons/knife/flint",
+          "modifier": {
+              "type": "minecraft:set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0,
+                "max": 13
+              }
+            },
+          "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.05
+            }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "ch_trip_and_magic:item/weapons/knife/flint",
+          "modifier": {
+              "type": "minecraft:set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0,
+                "max": 12
+              }
+            },
+          "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.05
+            }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "ch_trip_and_magic:item/weapons/glaive/flint",
+          "modifier": {
+              "type": "minecraft:set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0,
+                "max": 17
+              }
+            },
+          "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.05
+            }
+        }
+      ]
+    }
+  ]
+}

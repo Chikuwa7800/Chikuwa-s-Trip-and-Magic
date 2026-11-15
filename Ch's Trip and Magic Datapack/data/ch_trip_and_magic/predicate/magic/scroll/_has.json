@@ -1,0 +1,18 @@
+{
+    "type": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "slots": {
+            "weapon.*": {
+                "predicates": {
+                    "custom_data": {
+                        
+                        "item_type": "equipment",
+                        "equipment_type": "scroll",
+                        "item_magic": "true"
+                    }
+                }
+            }
+        }
+    }
+}

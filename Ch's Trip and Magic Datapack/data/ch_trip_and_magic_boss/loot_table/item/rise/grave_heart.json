@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "item.grave_heart",
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "item_lore.grave_heart.up",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "translate": "item_lore.grave_heart.down",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:item_model":"trip_magic:boss_item/ginunga/grave_heart",
+                "minecraft:custom_data": {
+                  
+                  "item_type": "equipment",
+                  "equipment_type": "grave_heart"
+                },
+                
+      "minecraft:rarity": "uncommon"
+              }
+            }
+          ],
+          "condition": {
+            "type": "all_of",
+            "terms": []
+          }
+        }
+      ]
+    }
+  ]
+}

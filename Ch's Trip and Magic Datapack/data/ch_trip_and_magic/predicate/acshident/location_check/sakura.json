@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:location_check",
+    "predicate": {
+      "block": {
+        "blocks": ["pink_petals"]
+      }
+    }
+  }
+  
+  

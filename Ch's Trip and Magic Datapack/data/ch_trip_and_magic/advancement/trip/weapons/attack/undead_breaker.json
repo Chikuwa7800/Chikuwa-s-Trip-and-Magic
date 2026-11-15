@@ -1,0 +1,46 @@
+{
+    "criteria": {
+      "crireria": {
+        "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+              "slots": {
+              "weapon.mainhand": {
+                "items": "iron_axe",
+                "predicates":{
+                  "custom_data": {
+                    "item_type": "weapon",
+                    "weapon_type": "undead_killer"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_player_attack",
+                "expected": true
+              }
+            ]
+          }
+        },
+        "entity": {
+          "type":"entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "#minecraft:undead"
+          }
+        }
+      }
+      }
+    },
+    "rewards": {
+      "function": "ch_trip_and_magic:trip/weapons/breaker"
+    }
+  }

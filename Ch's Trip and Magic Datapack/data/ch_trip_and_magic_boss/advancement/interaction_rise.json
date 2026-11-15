@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "criteria": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+              "entity_type": "minecraft:interaction",
+              "entity_tags":{
+              "any_of": [
+                "ch_tm_bosses_ginunga_summon"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": 
+      "ch_trip_and_magic_boss:ginga/summon_start_check"
+  }
+}

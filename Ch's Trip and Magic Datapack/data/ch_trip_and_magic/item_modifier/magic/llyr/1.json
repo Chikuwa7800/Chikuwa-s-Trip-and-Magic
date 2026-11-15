@@ -1,0 +1,11 @@
+{
+    "type": "set_components",
+    "components": {
+      "custom_model_data":{
+        "flags": [
+          false,
+          true
+        ]
+      }
+    }
+}

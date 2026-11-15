@@ -1,0 +1,322 @@
+{
+    "type": "any_of",
+    "terms": [
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "items": "bow"
+                            }
+                        }
+                    }
+                },
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "inventory.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "hotbar.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "weapon.offhand": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "items": "crossbow"
+                            }
+                        }
+                    }
+                },
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "inventory.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "hotbar.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "weapon.offhand": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "components": {
+                                    "custom_data": {
+                                        "item_type": "craive",
+                                        "glaive": false
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "inventory.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "hotbar.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "weapon.offhand": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "hotbar.*": {
+                                "components": {
+                                    "custom_data": {
+                                        "item_type": "weapon",
+                                        "item_magic": "true"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "weapon.offhand": {
+                                "items": "bow"
+                            }
+                        }
+                    }
+                },
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "inventory.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "hotbar.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "weapon.offhand": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "weapon.offhand": {
+                                "items": "crossbow"
+                            }
+                        }
+                    }
+                },
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "inventory.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "hotbar.*": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "type": "entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "slots": {
+                                    "weapon.offhand": {
+                                        "items": "#arrows"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "weapon.offhand": {
+                                "components": {
+                                    "custom_data": {
+                                        "item_type": "weapon",
+                                        "item_magic": "true"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

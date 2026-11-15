@@ -1,0 +1,1 @@
+scoreboard players operation @s ch_tm_magic_mana = @s ch_tm_magic_mana_max

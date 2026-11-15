@@ -1,0 +1,13 @@
+{
+
+    "type": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "entity_type": "item",
+        "slots": {
+            "contents": {
+                "items": "torch"
+            }
+        }
+    }
+}

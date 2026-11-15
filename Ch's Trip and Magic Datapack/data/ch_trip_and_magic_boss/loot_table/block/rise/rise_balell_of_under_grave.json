@@ -1,0 +1,84 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+      {
+        "rolls": 4,
+        "bonus_rolls": {
+          "type": "uniform",
+          "min": 1,
+          "max": 5
+        },
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:dark_oak_log"
+          }
+        ]
+      },
+      {
+        "rolls": 6,
+        "bonus_rolls": {
+          "type": "uniform",
+          "min": 0,
+          "max": 3
+        },
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:emerald",
+            "condition": {
+                "type": "random_chance",
+                "chance": 0.45
+              }
+          }
+        ]
+      },
+      {
+        "rolls": {
+          "type": "uniform",
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:diamond",
+            "condition": {
+                "type": "random_chance",
+                "chance": 0.25
+              }
+          }
+        ]
+      },
+      {
+        "rolls": {
+          "type": "uniform",
+          "min": 2,
+          "max": 6
+        },
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:gold_ingot",
+            "weight": 4,
+            "quality": 6
+          }
+        ]
+      },
+      {
+        "rolls": {
+          "type": "uniform",
+          "min": 3,
+          "max": 8
+        },
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:iron_ingot",
+            "weight": 2,
+            "quality": 4
+          }
+        ]
+      }
+    ]
+  }
