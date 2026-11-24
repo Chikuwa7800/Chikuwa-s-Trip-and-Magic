@@ -24,6 +24,7 @@ execute if entity @s[tag=ch_tm_magic_erosion_tick] run function ch_trip_and_magi
 execute if entity @s[tag=ch_tm_magic_flame_tick] run function ch_trip_and_magic:magic/effect/flame/main
 execute if entity @s[tag=ch_tm_magic_frost_tick] run function ch_trip_and_magic:magic/effect/frost/main
 execute if entity @s[tag=ch_tm_magic_wet_tick] run function ch_trip_and_magic:magic/effect/wet/main
+execute if entity @s[tag=ch_tm_magic_lightning_rapier_tick] run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/add_damage_tick
 
 execute if entity @s[type=#illager,predicate=ch_trip_and_magic:entities/raiding_illagers,tag=!set_loot] run function ch_trip_and_magic:trip/appdata/raiding
 

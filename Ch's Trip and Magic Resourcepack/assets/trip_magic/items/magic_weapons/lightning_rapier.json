@@ -1,7 +1,8 @@
 {
     "model": {
         "type": "condition",
-            "property": "using_item",
+            "property": "keybind_down",
+            "keybind": "key.use",
             "on_false": {
                 "type": "select",
             "property": "minecraft:display_context",

@@ -22,6 +22,21 @@
                         }
                     }
                     }
+                },
+                "damage": {
+                    "blocked": false,
+                    "type": {
+                        "tags": [
+                            {
+                                "expected": false,
+                                "id": "#ch_trip_and_magic:bolt"
+                            },
+                            {
+                                "expected": false,
+                                "id": "#is_lightning"
+                            }
+                        ]
+                    }
                 }
             }
         }

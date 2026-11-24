@@ -15,6 +15,7 @@
       "ch_trip_and_magic:magic/ice_lv3",
       "ch_trip_and_magic:magic/fire_lv3_hit",
       "ch_trip_and_magic:magic/void_lv4_hit",
-      "ch_trip_and_magic:entity/ginunga/chain_blast"
+      "ch_trip_and_magic:entity/ginunga/chain_blast",
+      "ch_trip_and_magic:lightning_rapier_bolt"
     ]
 }

@@ -3,10 +3,16 @@
         "using":{
             "trigger": "player_hurt_entity",
             "conditions": {
-                "player": {
-                    "type": "entity_properties",
-                    "entity": "this",
-                    "predicate": {
+                "damage": {
+                    "type": {
+                        "tags": [
+                            {
+                                "expected": true,
+                                "id": "#minecraft:is_player_attack"
+                            }
+                        ]
+                    },
+                    "source_entity": {
                         "slots": {
                         "weapon.mainhand": {
                             "items": "clock",
@@ -20,6 +26,11 @@
                                 }
                             }
                         }
+                    },
+                    "entity_tags": {
+                        "none_of": [
+                            "ch_tm_lightning_rapier_bolt_pl"
+                        ]
                     }
                     }
                 }

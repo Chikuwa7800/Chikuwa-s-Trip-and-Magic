@@ -35,5 +35,5 @@ execute if entity @s[tag=ch_tm_adure_counter] run function ch_trip_and_magic:mag
 
 function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/_charge/remove_tag_no_effect
 
-scoreboard players reset @s ch_trip_magic_death
+scoreboard players reset @s ch_tm_death_count
 kill @n[tag=ch_tm_death_marker]

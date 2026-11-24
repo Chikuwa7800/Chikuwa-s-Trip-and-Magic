@@ -9,7 +9,7 @@ tag @s[tag=ch_tm_hunger,tag=ch_tm_can_skywalk] remove ch_tm_can_skywalk
 tag @s[tag=!ch_tm_is_jumping,tag=ch_tm_did_skywalk] remove ch_tm_did_skywalk
 tag @s[scores={ch_tm_foodlevel=..6}] add ch_tm_hunger
 tag @s[scores={ch_tm_foodlevel=7..}] remove ch_tm_hunger
-execute if entity @s[scores={ch_trip_magic_death=1..}] run function ch_trip_and_magic:death_reset
+execute if entity @s[scores={ch_tm_death_count=1..}] run function ch_trip_and_magic:death_reset
 scoreboard players add @s[tag=ch_tm_cooldown_bash_shield] ch_tm_bash_shield_cooldown 1
 execute if entity @s[tag=ch_tm_cooldown_bash_shield,scores={ch_tm_bash_shield_cooldown=60..}] run function ch_trip_and_magic:trip/weapons/reuse_bash_shield
 

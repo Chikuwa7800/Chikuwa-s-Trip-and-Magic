@@ -127,7 +127,6 @@
  scoreboard objectives add ch_tm_magic_lightning_rapier_add dummy
  scoreboard objectives add ch_tm_magic_lightning_rapier_bolt dummy
  scoreboard objectives add ch_tm_magic_lightning_rapier_bolt_1 dummy
- scoreboard objectives add ch_tm_magic_lightning_rapier_bolt_2 dummy
  scoreboard objectives add ch_tm_magic_lightning_rapier_energy dummy
  scoreboard objectives add ch_tm_magic_lightning_rapier_attack dummy
  scoreboard objectives add ch_tm_magic_lightning_rapier_charge_reduce_mana dummy
