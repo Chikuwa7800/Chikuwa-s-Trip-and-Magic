@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "!kinetic_weapon": {},
+                "!piercing_weapon":{},
+                "attack_range":{
+                  "min_reach": 0,
+                  "max_reach": 3.25
+                },
+                "attack_animation": {
+                  "type": "whack"
+                },
+                "minecraft:item_name": {
+                  "translate": "item.spike_wand"
+                },
+                "minecraft:item_model": "trip_magic:magic_weapons/spike_wand",
+                "minecraft:rarity": "uncommon",
+                "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "item_condition": "ready",
+                  "weapon_type": "spike_wand",
+                  "item_magic": "true"
+                },
+                "unbreakable":{},
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:unbreakable",
+                    "attribute_modifiers"
+                  ]
+                },
+                "consumable":{
+                  "animation": "block",
+                  "consume_seconds": 1000000000
+                },
+                "attribute_modifiers": [
+        {
+          "id": "minecraft:temp",
+          "type": "attack_damage",
+          "amount": 0,
+          "operation": "add_value",
+          "slot": "mainhand",
+          "display": {
+            "type": "hidden"
+          }
+        },
+        {
+          "id": "minecraft:temp",
+          "type": "attack_speed",
+          "amount": 0,
+          "operation": "add_value",
+          "slot": "hand",
+          "display": {
+            "type": "hidden"
+          }
+        }
+      ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -64,7 +64,6 @@
                 },
                 "minecraft:tool": {
                   "rules":[],
-                  "damage_per_block": 0,
                   "can_destroy_blocks_in_creative": false
                 },
                 "piercing_weapon":{
