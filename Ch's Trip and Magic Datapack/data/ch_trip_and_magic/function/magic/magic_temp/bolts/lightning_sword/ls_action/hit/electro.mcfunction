@@ -1,3 +1,3 @@
 function ch_trip_and_magic:magic/magic_temp/bolts/lightning_sword/ls_action/effect_electro
-execute positioned ~-3.5 ~-3.5 ~-3.5 as @e[type=!#ch_trip_and_magic:cannot_hurt_entities,dx=6,dy=6,dz=6] positioned ~3.5 ~3.5 ~3.5 run function ch_trip_and_magic:magic/magic_temp/bolts/lightning_sword/ls_action/hit/damage with entity @n[tag=ch_tm_magic_lightning_sword_hit] data
+$execute positioned ~-3.5 ~-3.5 ~-3.5 as @e[type=!#ch_trip_and_magic:cannot_hurt_entities,dx=6,dy=6,dz=6] unless entity @s[scores={ch_tm_entity_id=$(owner)}] positioned ~3.5 ~3.5 ~3.5 run function ch_trip_and_magic:magic/magic_temp/bolts/lightning_sword/ls_action/hit/damage with entity @n[tag=ch_tm_magic_lightning_sword_hit] data
 data modify entity @s brightness set value {block:0,sky:0}

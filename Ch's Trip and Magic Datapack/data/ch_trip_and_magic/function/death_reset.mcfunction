@@ -32,6 +32,7 @@ execute if entity @s[tag=ch_tm_llyr_pl] run function ch_trip_and_magic:magic/mag
 execute if entity @s[tag=ch_tm_wave_surfing_pl] run function ch_trip_and_magic:magic/magic_temp/waters/wave_surfing/reset
 execute if entity @s[tag=ch_tm_adure_pl] run function ch_trip_and_magic:magic/magic_temp/fires/adure_burn/end
 execute if entity @s[tag=ch_tm_adure_counter] run function ch_trip_and_magic:magic/magic_temp/fires/adure_burn/end
+execute if entity @s[tag=ch_tm_verbel_glaicis] run function ch_trip_and_magic:magic/magic_temp/ices/verbel_glaicis/reset
 
 function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/_charge/remove_tag_no_effect
 

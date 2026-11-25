@@ -25,3 +25,4 @@ execute if entity @s[tag=ch.effect.spike] run function ch_effect_temp:vfx/spike/
 execute if entity @s[tag=ch.effect.counter] run function ch_effect_temp:vfx/counter/tick
 execute if entity @s[tag=ch.effect.wood_spike] run function ch_effect_temp:vfx/wood_spike/_def
 execute if entity @s[tag=ch.effect.gaia_eidis] run function ch_effect_temp:effect/gaia_eidis/tick
+execute if entity @s[tag=ch.effect.verbel_glaicis] run function ch_effect_temp:effect/verbel_glaicis/tick
