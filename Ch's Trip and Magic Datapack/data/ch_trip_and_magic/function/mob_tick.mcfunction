@@ -16,6 +16,7 @@ execute if entity @s[tag=ch_tm_vel_tulnna] run function ch_trip_and_magic:magic/
 execute if entity @s[tag=ch_tm_llyr_pl] run function ch_trip_and_magic:magic/magic_temp/waters/llyr_deluge/main
 execute if entity @s[tag=ch_tm_adure_pl] run function ch_trip_and_magic:magic/magic_temp/fires/adure_burn/tick
 execute if entity @s[tag=ch_tm_adure_counter] run function ch_trip_and_magic:magic/magic_temp/fires/adure_burn/count_tick
+execute if entity @s[tag=ch_tm_verbel_glaicis] anchored eyes positioned ^ ^ ^0.01 positioned ~ ~-0.35 ~ rotated as @s run function ch_trip_and_magic:magic/magic_temp/ices/verbel_glaicis/tick
 
 execute if entity @s[tag=ch_tm_magic_abyss_tick] run function ch_trip_and_magic:magic/effect/abyss/main
 execute if entity @s[tag=ch_tm_magic_cut_tick] run function ch_trip_and_magic:magic/effect/cut/main

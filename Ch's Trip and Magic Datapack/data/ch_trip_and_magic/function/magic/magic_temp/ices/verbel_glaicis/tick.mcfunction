@@ -1,0 +1,8 @@
+scoreboard players add @s ch_tm_magic_verbal_tick 1
+
+execute if score @s ch_tm_magic_mana matches ..0 run return run function ch_trip_and_magic:magic/magic_temp/ices/verbel_glaicis/reset
+execute if score @s ch_tm_magic_verbal_tick matches 1 run attribute @s minecraft:movement_speed base set 0.025
+execute if score @s ch_tm_magic_verbal_tick matches 11 run attribute @s minecraft:friction_modifier base set 100000000000
+execute if score @s ch_tm_magic_verbal_tick matches 11.. run scoreboard players remove @s ch_tm_magic_mana 1
+execute if score @s ch_tm_magic_verbal_tick matches 11.. run function ch_trip_and_magic:magic/magic_temp/ices/verbel_glaicis/laser
+execute if score @s ch_tm_magic_verbal_tick matches 61.. run function ch_trip_and_magic:magic/magic_temp/ices/verbel_glaicis/reset
