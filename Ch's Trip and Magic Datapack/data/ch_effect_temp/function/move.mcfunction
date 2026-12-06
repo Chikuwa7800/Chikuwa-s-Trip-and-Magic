@@ -25,4 +25,6 @@ execute if entity @s[tag=ch.effect.spike] run function ch_effect_temp:vfx/spike/
 execute if entity @s[tag=ch.effect.counter] run function ch_effect_temp:vfx/counter/tick
 execute if entity @s[tag=ch.effect.wood_spike] run function ch_effect_temp:vfx/wood_spike/_def
 execute if entity @s[tag=ch.effect.gaia_eidis] run function ch_effect_temp:effect/gaia_eidis/tick
-execute if entity @s[tag=ch.effect.verbel_glaicis] run function ch_effect_temp:effect/verbel_glaicis/tick
+execute if entity @s[tag=ch.effect.outside_sight] run function ch_effect_temp:vfx/outside_sight/_def
+execute if entity @s[tag=ch.effect.laser_sight] run function ch_effect_temp:vfx/laser_sight/_def
+execute if entity @s[tag=ch.effect.complete_sight] run function ch_effect_temp:vfx/complete_sight/_def

@@ -62,6 +62,33 @@
       "chars": [
         "\uE006"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "trip_magic:font/vfx/complete_sight.png",
+      "height":128,
+      "ascent": 64,
+      "chars": [
+        "\uE007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "trip_magic:font/vfx/laser_sight.png",
+      "height":128,
+      "ascent": 64,
+      "chars": [
+        "\uE008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "trip_magic:font/vfx/outside_sight.png",
+      "height":128,
+      "ascent": 64,
+      "chars": [
+        "\uE009"
+      ]
     }
   ]
 }
