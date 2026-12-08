@@ -3,13 +3,11 @@
       "ch_trip_and_magic:magic/waters_lv2",
       "ch_trip_and_magic:effect/abyss",
       "ch_trip_and_magic:effect/abyss_last",
-      "ch_trip_and_magic:effect/cut",
       "ch_trip_and_magic:effect/electro",
       "ch_trip_and_magic:effect/erosion",
       "ch_trip_and_magic:effect/wet",
       "ch_trip_and_magic:effect/flame",
       "ch_trip_and_magic:effect/frost",
-      "ch_trip_and_magic:cut",
       "ch_trip_and_magic:entity/ginunga/chain_blast.blast"
     ]
 }

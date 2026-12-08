@@ -1,6 +1,5 @@
 {
     "values": [
-      "ch_trip_and_magic:cut",
       "ch_trip_and_magic:effect/abyss_last",
       "ch_trip_and_magic:add_damage_bypass_cooldown",
       "ch_trip_and_magic:entity/ginunga/chain_blast",
