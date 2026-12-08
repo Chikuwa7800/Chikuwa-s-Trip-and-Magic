@@ -374,6 +374,13 @@
       }
     ]
   },
+  "magic.ice.verbel_glaicis.charge":{
+    "sounds": [
+      {
+        "name": "trip_magic:magic/spell/ice/verbel_glaicis_charge"
+      }
+    ]
+  },
   "magic.water.chalch_veil.start":{
     "sounds": [
       "trip_magic:magic/spell/water/chalch_veil"

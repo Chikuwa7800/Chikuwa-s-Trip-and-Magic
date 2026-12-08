@@ -1,3 +1,4 @@
+tag @s remove ch_tm_spell_charged_lv2
 tag @s remove ch_tm_spell_charged_lv3
 tag @s remove ch_tm_spell_charged_lv4
 tag @s remove ch_tm_spell_charged_lv5

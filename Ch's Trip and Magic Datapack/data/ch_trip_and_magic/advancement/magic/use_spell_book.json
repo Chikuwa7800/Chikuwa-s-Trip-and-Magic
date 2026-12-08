@@ -1,0 +1,21 @@
+{
+    "criteria": {
+        "used":{
+            "trigger": "using_item",
+            "conditions": {
+                "item": {
+                    "items": [
+                        "clock"
+                    ],
+                    "predicates": {
+                        "custom_data": {
+                            "item_type": "weapon",
+                            "weapon_type": "magic_book",
+                            "item_magic": "true"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

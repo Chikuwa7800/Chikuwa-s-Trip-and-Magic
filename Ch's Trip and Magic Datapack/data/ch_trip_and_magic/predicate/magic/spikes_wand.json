@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "slots": {
+      "weapon.*": {
+        "predicates": {
+          "minecraft:custom_data": {
+                "item_type": "weapon",
+                "item_condition": "ready",
+                "weapon_type": "spike_wand",
+                "item_magic": "true"
+          }
+        }
+      }
+    }
+  }
+}

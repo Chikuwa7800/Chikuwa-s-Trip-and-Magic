@@ -1,0 +1,22 @@
+{
+    "criteria": {
+        "used":{
+            "trigger": "using_item",
+            "conditions": {
+                "item": {
+                    "items": [
+                        "diamond_spear"
+                    ],
+                    "predicates": {
+                        "custom_data": {
+                            "item_type": "weapon",
+                            "item_condition": "ready",
+                            "weapon_type": "spike_wand",
+                            "item_magic": "true"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

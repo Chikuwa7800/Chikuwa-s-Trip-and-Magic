@@ -53,3 +53,5 @@ execute if entity @s[type=husk,tag=!ch_tm_trip_mobs] run function ch_trip_and_ma
 execute if entity @s[type=parched,tag=!ch_tm_trip_mobs] run function ch_trip_and_magic:trip/mobs/firld_boss/summon/parched
 
 execute if entity @s[tag=ch_tm_magic_lightning_rapier_tick] run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/add_damage_tick
+
+execute if entity @s[tag=ch_tm_gust_burster_blaster] unless function ch_trip_and_magic:check_guster run kill @s

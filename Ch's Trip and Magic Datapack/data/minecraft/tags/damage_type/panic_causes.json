@@ -27,6 +27,7 @@
       "ch_trip_and_magic:magic/waters_lv5",
       "ch_trip_and_magic:cut",
       "ch_trip_and_magic:lightning_rapier_bolt",
-      "ch_trip_and_magic:magic/ice_spikes"
+      "ch_trip_and_magic:magic/ice_spikes",
+      "ch_trip_and_magic:magic/nature_lv3"
     ]
 }

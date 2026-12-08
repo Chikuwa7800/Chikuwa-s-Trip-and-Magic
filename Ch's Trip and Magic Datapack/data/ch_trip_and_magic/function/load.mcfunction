@@ -88,7 +88,6 @@
  scoreboard objectives add ch_tm_wave_surfing_tick dummy
  scoreboard objectives add ch_tm_spell_charge dummy
  scoreboard objectives add ch_tm_magic_gust_cooldown dummy
- scoreboard objectives add ch_tm_magic_gust_tick dummy
  scoreboard objectives add ch_tm_magic_mana_max_xp dummy
  scoreboard objectives add ch_tm_magic_mana_up_xp dummy
  scoreboard objectives add ch_tm_magic_xp_level level
@@ -153,6 +152,7 @@
  scoreboard objectives add ch_tm_magic_oblivion_cooldown dummy
  scoreboard objectives add ch_tm_erebos_cooldown dummy
  scoreboard objectives add ch_tm_gaia_cooldown dummy
+ scoreboard objectives add ch_tm_spike_wand_use_tick dummy
 
 # trip
  scoreboard objectives add ch_tm_weapons_flint_knife_hit_fire_tick dummy

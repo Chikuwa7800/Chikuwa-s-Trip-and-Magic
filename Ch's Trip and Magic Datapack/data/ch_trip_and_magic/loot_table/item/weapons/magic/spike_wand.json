@@ -39,8 +39,12 @@
                   ]
                 },
                 "consumable":{
-                  "animation": "block",
+                  "animation": "none",
                   "consume_seconds": 1000000000
+                },
+                "use_effects":{
+                  "can_sprint": false,
+                  "speed_multiplier": 0.75
                 },
                 "attribute_modifiers": [
         {

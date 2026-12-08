@@ -1,10 +1,10 @@
-particle minecraft:snowflake ~0.125 ~ ~ ^ ^ ^100000000000000000 0.0000000000000001 0
-particle minecraft:snowflake ~ ~ ~0.125 ^ ^ ^100000000000000000 0.0000000000000001 0
-particle minecraft:snowflake ~-0.125 ~ ~ ^ ^ ^100000000000000000 0.0000000000000001 0
-particle minecraft:snowflake ~ ~ ~-0.125 ^ ^ ^100000000000000000 0.0000000000000001 0
-particle minecraft:snowflake ~ ~-0.125 ~ ^ ^ ^100000000000000000 0.0000000000000001 0
-particle minecraft:snowflake ~ ~0.125 ~ ^ ^ ^100000000000000000 0.0000000000000001 0
-particle minecraft:snowflake ~ ~ ~ ^ ^ ^100000000000000000 0.0000000000000001 0 force
+particle minecraft:snowflake ~0.125 ~ ~ ^ ^ ^100000000000000000 0.00000000000000004 0
+particle minecraft:snowflake ~ ~ ~0.125 ^ ^ ^100000000000000000 0.00000000000000005 0
+particle minecraft:snowflake ~-0.125 ~ ~ ^ ^ ^100000000000000000 0.00000000000000006 0
+particle minecraft:snowflake ~ ~ ~-0.125 ^ ^ ^100000000000000000 0.00000000000000007 0
+particle minecraft:snowflake ~ ~-0.125 ~ ^ ^ ^100000000000000000 0.00000000000000008 0
+particle minecraft:snowflake ~ ~0.125 ~ ^ ^ ^100000000000000000 0.00000000000000009 0
+particle minecraft:snowflake ~ ~ ~ ^ ^ ^100000000000000000 0.00000000000001 0 force
 summon marker ~ ~ ~ {Tags:["ch_tm_verbel_glaicis_dummy"]}
 execute store result entity @n[tag=ch_tm_verbel_glaicis_dummy] data."owner" int 1 run scoreboard players get @s ch_tm_entity_id
 scoreboard players operation @n[tag=ch_tm_verbel_glaicis_dummy] ch_tm_entity_id = @s ch_tm_entity_id

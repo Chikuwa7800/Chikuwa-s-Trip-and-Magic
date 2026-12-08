@@ -1,0 +1,3 @@
+$tellraw @s [{"translate":"notice.notenough_mana","color":"dark_red","italic":false},{"text":" ","bold":false,"italic":false,"underlined":false},{"translate":"notice.required","color":"dark_red","bold":false,"italic":false,"underlined":false},{"text":"$(mana)","color":"dark_red","bold":false,"italic":false,"underlined":false}]
+function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/no
+scoreboard players set @s ch_tm_spike_wand_use_tick 0

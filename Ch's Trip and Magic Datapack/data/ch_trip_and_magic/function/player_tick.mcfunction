@@ -50,3 +50,5 @@ execute if entity @s[predicate=ch_trip_and_magic:magic/magic_core/regene_up,pred
 execute if entity @s[predicate=ch_trip_and_magic:magic/scroll/_has,predicate=ch_trip_and_magic:score/used_stick] run function ch_trip_and_magic:magic/items/artifacts/scroll/def
 
 execute if predicate ch_trip_and_magic:score/used_stick run function ch_trip_and_magic:reset_usestick
+
+execute if predicate ch_trip_and_magic:magic/spikes_wand run function ch_trip_and_magic:magic/items/weapons/spike_wand/use

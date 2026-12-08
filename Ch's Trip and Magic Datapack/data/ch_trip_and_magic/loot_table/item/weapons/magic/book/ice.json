@@ -1,17 +1,24 @@
 {
-  "type": "minecraft:generic",
+  "type":"generic",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:warped_fungus_on_a_stick",
+          "name": "minecraft:clock",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
-                "minecraft:bundle_contents": [],
+                "consumable":{
+                  "animation": "bundle",
+                  "consume_seconds": 1000000000
+                },
+                "use_effects":{
+                  "can_sprint": false,
+                  "speed_multiplier": 0.5
+                },"minecraft:bundle_contents": [],
                 "minecraft:item_name": {
                   "translate": "item.spell_book.ice",
                   "extra": [

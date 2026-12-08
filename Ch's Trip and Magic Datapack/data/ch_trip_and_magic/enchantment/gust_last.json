@@ -1,0 +1,50 @@
+{
+    "description": "gust_last",
+    "anvil_cost": 1000000,
+    "supported_items": "saddle",
+    "slots": [
+        "saddle"
+    ],
+    "weight": 1,
+    "min_cost": {
+        "base": 1000000,
+        "per_level_above_first": 1000000
+    },
+    "max_cost": {
+        "base": 1000000,
+        "per_level_above_first": 1000000
+    },
+    "exclusive_set": "#in_enchanting_table",
+    "max_level": 1,
+    "effects": {
+        "tick": [
+            {
+                "requirements": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": "armor_stand"
+                    }
+                },
+                "effect": {
+                    "type": "explode",
+                    "knockback_multiplier": 1,
+                    "large_particle": {
+                    "type": "minecraft:gust_emitter_large"
+                    },
+                    "radius": 3,
+                    "small_particle": {
+                      "type": "minecraft:gust_emitter_large"
+                    },
+                    "sound": "minecraft:entity.wind_charge.wind_burst",
+                    "block_interaction": "none",
+                    "immune_blocks": "#minecraft:blocks_wind_charge_explosions",
+                    "attribute_to_user": true,
+                    "offset": [
+                        0,-0.25,0
+                    ]
+                }
+            }
+        ]
+    }
+}

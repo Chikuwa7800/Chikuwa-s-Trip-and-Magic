@@ -1,3 +1,4 @@
+tag @s remove ch_tm_spell_charged_lv2
 tag @s add ch_tm_spell_charged_lv3
 playsound block.trial_spawner.spawn_item_begin player @a ~ ~ ~ 1 0.5
 playsound block.enchantment_table.use hostile @a ~ ~ ~ 1 0.75

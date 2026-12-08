@@ -1,0 +1,1 @@
+playsound trip_magic:magic.ice.verbel_glaicis.start player @a ~ ~ ~ 1 1

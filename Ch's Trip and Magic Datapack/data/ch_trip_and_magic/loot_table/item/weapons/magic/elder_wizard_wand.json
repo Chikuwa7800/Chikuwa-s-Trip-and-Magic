@@ -46,7 +46,6 @@
                 "minecraft:tool": {
                   "rules": [],
                   "default_mining_speed": 1,
-                  "damage_per_block": 0,
                   "can_destroy_blocks_in_creative": false
                 },
                 "attribute_modifiers": [

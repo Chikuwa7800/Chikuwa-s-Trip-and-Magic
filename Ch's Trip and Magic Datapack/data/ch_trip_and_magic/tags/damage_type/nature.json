@@ -2,6 +2,7 @@
     "values": [
         "ch_trip_and_magic:magic/nature_lv1",
         "ch_trip_and_magic:magic/nature_lv2",
+        "ch_trip_and_magic:magic/nature_lv3",
         "ch_trip_and_magic:magic/nature_lv4"
     ]
 }
