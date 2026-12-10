@@ -1,0 +1,61 @@
+{
+    "targets": { 
+        "swap": {} 
+    },
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/vinette_color",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                }
+            ],
+
+            "output": "swap",
+            "uniforms": {
+                "VignetteConfig": [
+                    {
+                        "name": "Color",
+                        "type": "vec3",
+                        "value": [0.0, 0.0, 1.0]
+                    },
+                    {
+                        "name": "Opacity",
+                        "type": "float",
+                        "value": 0.25
+                    }
+                ]
+            }
+        },
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/vinette_color",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "swap"
+                }
+            ],
+
+            "output": "minecraft:main",
+            "uniforms": {
+                "VignetteConfig": [
+                    {
+                        "name": "Color",
+                        "type": "vec3",
+                        "value": [0.0, 0.0, 1.0]
+                    },
+                    {
+                        "name": "Opacity",
+                        "type": "float",
+                        "value": 0.25
+                    }
+                ]
+            }
+        }
+    ]
+}
