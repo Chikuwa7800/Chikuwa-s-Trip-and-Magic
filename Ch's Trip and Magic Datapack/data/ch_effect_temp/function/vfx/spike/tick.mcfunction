@@ -5,6 +5,6 @@
  scoreboard players add @s ch_effect_vfx_timer 1
 
 $execute as @n[type=!#ch_trip_and_magic:cannot_hurt_entities,scores={ch_tm_entity_id=$(owner)},tag=ch_tm_spikes_charging] at @s anchored eyes positioned ^1 ^ ^1 run tp @n[tag=ch.effect.spike.front,scores={ch_tm_entity_id=$(owner)}] ^ ^ ^ ~ ~
-$execute as @n[type=!#ch_trip_and_magic:cannot_hurt_entities,scores={ch_tm_entity_id=$(owner)},tag=ch_tm_spikes_charging] at @s anchored eyes positioned ^1 ^ ^1 run tp @n[tag=ch.effect.spike.back,scores={ch_tm_entity_id=$(owner)}] ^ ^ ^ ~ ~
+$execute as @n[type=!#ch_trip_and_magic:cannot_hurt_entities,scores={ch_tm_entity_id=$(owner)},tag=ch_tm_spikes_charging] at @s anchored eyes positioned ^1 ^ ^1 run return run tp @n[tag=ch.effect.spike.back,scores={ch_tm_entity_id=$(owner)}] ^ ^ ^ ~ ~
 
-$execute if entity @n[type=!#ch_trip_and_magic:cannot_hurt_entities,scores={ch_tm_entity_id=$(owner)},tag=!ch_tm_spikes_charging] run function ch_effect_temp:vfx/spike/end
+function ch_effect_temp:vfx/spike/end

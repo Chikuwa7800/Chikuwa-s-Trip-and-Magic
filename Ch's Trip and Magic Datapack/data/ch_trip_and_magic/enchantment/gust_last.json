@@ -29,13 +29,7 @@
                 "effect": {
                     "type": "explode",
                     "knockback_multiplier": 1,
-                    "large_particle": {
-                    "type": "minecraft:gust_emitter_large"
-                    },
                     "radius": 3,
-                    "small_particle": {
-                      "type": "minecraft:gust_emitter_large"
-                    },
                     "sound": "minecraft:entity.wind_charge.wind_burst",
                     "block_interaction": "none",
                     "immune_blocks": "#minecraft:blocks_wind_charge_explosions",

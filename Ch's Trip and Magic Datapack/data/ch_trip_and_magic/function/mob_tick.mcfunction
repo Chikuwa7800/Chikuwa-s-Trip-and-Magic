@@ -19,7 +19,6 @@ execute if entity @s[tag=ch_tm_adure_counter] run function ch_trip_and_magic:mag
 execute if entity @s[tag=ch_tm_verbel_glaicis] anchored eyes positioned ^ ^ ^0.01 positioned ~ ~-0.35 ~ rotated as @s run function ch_trip_and_magic:magic/magic_temp/ices/verbel_glaicis/tick
 
 execute if entity @s[tag=ch_tm_magic_abyss_tick] run function ch_trip_and_magic:magic/effect/abyss/main
-execute if entity @s[tag=ch_tm_magic_cut_tick] run function ch_trip_and_magic:magic/effect/cut/main
 execute if entity @s[tag=ch_tm_magic_electro_tick] run function ch_trip_and_magic:magic/effect/electro/main
 execute if entity @s[tag=ch_tm_magic_erosion_tick] run function ch_trip_and_magic:magic/effect/erosion/main
 execute if entity @s[tag=ch_tm_magic_flame_tick] run function ch_trip_and_magic:magic/effect/flame/main
