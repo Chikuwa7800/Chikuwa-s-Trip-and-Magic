@@ -1,0 +1,29 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/handheld_rod",
+	"textures": {
+		"layer0": "trip_magic:item/magic_staff/temp"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [27.75, 90, 0],
+			"translation": [0, 2.25, 1.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [27.75, -90, 0],
+			"translation": [0, 2.25, 1.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [22, 90, 0],
+			"translation": [0, 3.75, 1.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [22, -90, 0],
+			"translation": [0, 3.75, 1.25]
+		},
+		"ground": {
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

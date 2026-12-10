@@ -8,13 +8,13 @@
 	"gui_light": "front",
 	"display": {
 		"thirdperson_righthand": {
-			"rotation": [6.5, 90, 0],
-			"translation": [0, 2.75, -1.5],
+			"rotation": [64.75, 90, 0],
+			"translation": [0, 4.75, 4.25],
 			"scale": [1.7, 1.7, 0.85]
 		},
 		"thirdperson_lefthand": {
-			"rotation": [6.5, -90, 0],
-			"translation": [0, 2.75, -1.5],
+			"rotation": [64.75, -90, 0],
+			"translation": [0, 4.75, 4.25],
 			"scale": [1.7, 1.7, 0.85]
 		},
 		"firstperson_righthand": {

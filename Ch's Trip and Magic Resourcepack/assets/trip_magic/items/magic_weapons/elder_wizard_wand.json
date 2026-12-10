@@ -16,8 +16,17 @@
       }
     ],
     "fallback": {
-      "type": "minecraft:model",
-      "model": "trip_magic:item/magic_staff/elder_wizard_wand_in_hand"
+      "type": "minecraft:condition",
+      "property": "keybind_down",
+      "keybind": "key.use",
+      "on_true": {
+        "type": "model",
+        "model": "trip_magic:item/magic_staff/elder_wizard_wand_in_hand_casting"
+      },
+      "on_false": {
+        "type": "model",
+        "model": "trip_magic:item/magic_staff/elder_wizard_wand_in_hand"
+      }
     },
     "property": "minecraft:display_context"
   }

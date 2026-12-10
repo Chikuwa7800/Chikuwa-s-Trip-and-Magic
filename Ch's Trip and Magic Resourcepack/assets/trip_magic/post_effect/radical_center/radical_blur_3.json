@@ -1,0 +1,63 @@
+{
+    "targets": { 
+        "swap": {} 
+    },
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/radical_blur",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                }
+            ],
+
+            "output": "swap",
+
+            "uniforms": {
+                "RadialConfig": [
+                    {
+                        "name": "Center",
+                        "type": "vec2",
+                        "value": [0.5, 0.5]
+                    },
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 0.16
+                    }
+                ]
+            }
+        },
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/radical_blur",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "swap"
+                }
+            ],
+
+            "output": "minecraft:main",
+
+            "uniforms": {
+                "RadialConfig": [
+                    {
+                        "name": "Center",
+                        "type": "vec2",
+                        "value": [0.5, 0.5]
+                    },
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 0.16
+                    }
+                ]
+            }
+        }
+    ]
+}

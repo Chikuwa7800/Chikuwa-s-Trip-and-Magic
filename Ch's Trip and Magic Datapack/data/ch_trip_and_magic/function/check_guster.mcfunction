@@ -1,1 +1,1 @@
-execute on vehicle if entity @s[type=breeze_wind_charge] run return 1
+execute on vehicle if entity @s[type=wind_charge] run return 1

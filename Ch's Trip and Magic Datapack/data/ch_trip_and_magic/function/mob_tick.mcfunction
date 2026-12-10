@@ -26,24 +26,6 @@ execute if entity @s[tag=ch_tm_magic_frost_tick] run function ch_trip_and_magic:
 execute if entity @s[tag=ch_tm_magic_wet_tick] run function ch_trip_and_magic:magic/effect/wet/main
 execute if entity @s[tag=ch_tm_magic_lightning_rapier_tick] run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/add_damage_tick
 
-execute if entity @s[type=#illager,predicate=ch_trip_and_magic:entities/raiding_illagers,tag=!set_loot] run function ch_trip_and_magic:trip/appdata/raiding
-
-execute if entity @s[type=evoker,tag=!set_loot] store result score @s ch_tm_random run random value 1..10
-execute if entity @s[type=evoker,tag=!set_loot,scores={ch_tm_random=7..10}] run function ch_trip_and_magic:trip/appdata/change_to_having_staff
-tag @s[type=evoker,tag=!set_loot] add set_loot
-execute if entity @s[type=villager,tag=!set_loot] run data merge entity @s {DeathLootTable:"ch_trip_and_magic:entities/villager"}
-tag @s[type=villager,tag=!set_loot] add set_loot
-
-execute if entity @s[tag=ch_tm_evoker_have_staff] run particle dust{color:[0.016,0.345,0.302],scale:0.5} ~ ~1.5 ~ 0.1 0.1 0.1 0. 10 force
-
-execute if entity @s[type=zombie,tag=ch_tm_trip_mobs_famer_zombie] run function ch_trip_and_magic:trip/mobs/firld_boss/main/zombie/fummer_zombie/main
-execute if entity @s[type=skeleton,tag=ch_tm_trip_mobs_magic_skeleton] run function ch_trip_and_magic:trip/mobs/firld_boss/main/skeleton/magic
-execute if entity @s[type=stray,tag=ch_tm_trip_mobs_magic_stray] run function ch_trip_and_magic:trip/mobs/firld_boss/main/stray/magic
-execute if entity @s[type=bogged,tag=ch_tm_trip_mobs_magic_bogged] run function ch_trip_and_magic:trip/mobs/firld_boss/main/bogged/magic
-execute if entity @s[type=husk,tag=ch_tm_trip_mobs_warrior_husk] run function ch_trip_and_magic:trip/mobs/firld_boss/main/husk/warrior/main
-execute if entity @s[type=parched,tag=ch_tm_trip_mobs_magic_parched] run function ch_trip_and_magic:trip/mobs/firld_boss/main/parched/magic
-execute if entity @s[type=vindicator,tag=ch_tm_trip_mobs_craive_illager] run function ch_trip_and_magic:trip/mobs/firld_boss/main/illager/craiver/main
-
 execute if entity @s[type=skeleton,tag=!ch_tm_trip_mobs] run function ch_trip_and_magic:trip/mobs/firld_boss/summon/skeleton
 execute if entity @s[type=zombie,tag=!ch_tm_trip_mobs] run function ch_trip_and_magic:trip/mobs/firld_boss/summon/zombie
 execute if entity @s[type=stray,tag=!ch_tm_trip_mobs] run function ch_trip_and_magic:trip/mobs/firld_boss/summon/stray
@@ -54,3 +36,13 @@ execute if entity @s[type=parched,tag=!ch_tm_trip_mobs] run function ch_trip_and
 execute if entity @s[tag=ch_tm_magic_lightning_rapier_tick] run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/add_damage_tick
 
 execute if entity @s[tag=ch_tm_gust_burster_blaster] unless function ch_trip_and_magic:check_guster run kill @s
+
+execute if entity @s[type=#illager,predicate=ch_trip_and_magic:entities/raiding_illagers,tag=!set_loot] run function ch_trip_and_magic:trip/appdata/raiding
+
+execute if entity @s[type=evoker,tag=!set_loot] store result score @s ch_tm_random run random value 1..10
+execute if entity @s[type=evoker,tag=!set_loot,scores={ch_tm_random=7..10}] run function ch_trip_and_magic:trip/appdata/change_to_having_staff
+tag @s[type=evoker,tag=!set_loot] add set_loot
+execute if entity @s[type=villager,tag=!set_loot] run data merge entity @s {DeathLootTable:"ch_trip_and_magic:entities/villager"}
+tag @s[type=villager,tag=!set_loot] add set_loot
+
+execute if entity @s[tag=ch_tm_evoker_have_staff] run particle dust{color:[0.016,0.345,0.302],scale:0.5} ~ ~1.5 ~ 0.1 0.1 0.1 0. 10 force

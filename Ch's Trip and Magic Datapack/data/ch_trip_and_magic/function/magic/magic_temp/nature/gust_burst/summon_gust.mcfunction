@@ -1,4 +1,4 @@
-$summon breeze_wind_charge ~ ~ ~ {Tags:["ch_tm_gust_burster","ch_tm.magic_entity"],Owner:$(UUID),Passengers:[{id:"armor_stand",Invisible:true,Invulnerable:true,Tags:["ch_tm_gust_burster_blaster"],Small:true,equipment:{saddle:{id:"saddle",count:1,components:{"enchantments":{"ch_trip_and_magic:gust_last":1}}}}}]}
+$summon wind_charge ~ ~ ~ {Tags:["ch_tm_gust_burster","ch_tm.magic_entity"],Owner:$(UUID),Passengers:[{id:"armor_stand",Invisible:true,Invulnerable:true,Tags:["ch_tm_gust_burster_blaster"],Small:true,equipment:{saddle:{id:"saddle",count:1,components:{"enchantments":{"ch_trip_and_magic:gust_last":1}}}}}]}
 execute store result score @n[tag=ch_tm_gust_burster] ch_tm_entity_id run scoreboard players get @s ch_tm_entity_id
 execute store result entity @n[tag=ch_tm_gust_burster] data."owner" int 1 run scoreboard players get @s ch_tm_entity_id
 summon marker ~ ~ ~ {Tags:["ch_motion_marker"]}

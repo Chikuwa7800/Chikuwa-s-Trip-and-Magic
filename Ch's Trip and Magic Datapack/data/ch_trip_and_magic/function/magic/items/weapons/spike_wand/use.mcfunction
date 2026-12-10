@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:item/lift_wand/use
+#|| @trip_magic:item/lift_wand/use
 #||
 #||    # function
-#||        @ch_harmonizer:player_tick
+#||        @trip_magic:player_tick
 #||
 #|| ------ End ------ ||#
 execute if predicate {"type": "entity_properties",entity:"this",predicate:{"type_specific/player":{advancements:{"ch_trip_and_magic:magic/use_spike_wand":false}}}} run return run function ch_trip_and_magic:magic/items/weapons/spike_wand/reset

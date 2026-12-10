@@ -28,7 +28,7 @@
                 },
                 "effect": {
                     "type": "explode",
-                    "knockback_multiplier": 1,
+                    "knockback_multiplier": 1.5,
                     "radius": 3,
                     "sound": "minecraft:entity.wind_charge.wind_burst",
                     "block_interaction": "none",

@@ -1,0 +1,51 @@
+{
+    "targets": { 
+        "swap": {} 
+    },
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/contrast",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                }
+            ],
+
+            "output": "swap",
+            "uniforms": {
+                "ContrastConfig": [
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 0.5
+                    }
+                ]
+            }
+        },
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/contrast",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "swap"
+                }
+            ],
+
+            "output": "minecraft:main",
+            "uniforms": {
+                "ContrastConfig": [
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 0.5
+                    }
+                ]
+            }
+        }
+    ]
+}

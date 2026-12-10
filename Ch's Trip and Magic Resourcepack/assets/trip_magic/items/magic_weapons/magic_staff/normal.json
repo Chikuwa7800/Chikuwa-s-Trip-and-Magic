@@ -1,17 +1,13 @@
 {
     "model": {
-        "type": "select",
-        "property": "minecraft:display_context",
-        "cases": [
-            {
-                "when": "fixed",
-                "model": {
-                    "type": "minecraft:model",
-                    "model": "trip_magic:item/magic_staff/temp"
-                }
-            }
-        ],
-        "fallback": {
+        "type": "condition",
+        "property": "keybind_down",
+        "keybind": "key.use",
+        "on_true": {
+            "type": "minecraft:model",
+            "model": "trip_magic:item/magic_staff/temp_casting"
+        },
+        "on_false": {
             "type": "minecraft:model",
             "model": "trip_magic:item/magic_staff/temp"
         }

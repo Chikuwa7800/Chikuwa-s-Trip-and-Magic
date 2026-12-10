@@ -1,0 +1,31 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "trip_magic:item/magic_staff/spike_wand_in_hand"
+	},
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [6.5, 90, 0],
+			"translation": [0, 2.75, -1.5],
+			"scale": [1.7, 1.7, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [6.5, -90, 0],
+			"translation": [0, 2.75, -1.5],
+			"scale": [1.7, 1.7, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [-22, 90, 0],
+			"translation": [3.13, 4.5, -0.87],
+			"scale": [1.36, 1.36, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-22, -90, 0],
+			"translation": [3.13, 4.5, -0.87],
+			"scale": [1.36, 1.36, 0.68]
+		}
+	}
+}
