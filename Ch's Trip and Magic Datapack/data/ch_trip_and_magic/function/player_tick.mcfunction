@@ -7,6 +7,7 @@ tag @s[tag=ch_tm_is_jumping,predicate=ch_trip_and_magic:acshident/location_check
 tag @s[tag=!ch_tm_is_jumping,tag=ch_tm_can_skywalk] remove ch_tm_can_skywalk
 tag @s[tag=ch_tm_hunger,tag=ch_tm_can_skywalk] remove ch_tm_can_skywalk
 tag @s[tag=!ch_tm_is_jumping,tag=ch_tm_did_skywalk] remove ch_tm_did_skywalk
+
 tag @s[scores={ch_tm_foodlevel=..6}] add ch_tm_hunger
 tag @s[scores={ch_tm_foodlevel=7..}] remove ch_tm_hunger
 execute if entity @s[scores={ch_tm_death_count=1..}] run function ch_trip_and_magic:death_reset
