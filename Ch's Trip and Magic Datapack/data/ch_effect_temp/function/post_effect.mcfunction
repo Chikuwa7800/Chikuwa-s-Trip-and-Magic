@@ -1,6 +1,7 @@
 execute if entity @s[tag=ch.posteffect.blurRadical] run function ch_effect_temp:post_effect/blur_radical/tick
 execute if entity @s[tag=ch.posteffect.contrastAsgars] run function ch_effect_temp:post_effect/contrast_asgars/tick
 execute if entity @s[tag=ch.posteffect.convolveMono] run function ch_effect_temp:post_effect/convolve_mono/tick
+execute if entity @s[tag=ch.posteffect.convolveMonoFade] run function ch_effect_temp:post_effect/convolve_mono_fade/tick
 execute if entity @s[tag=ch.posteffect.inverse] run function ch_effect_temp:post_effect/inverse/tick
 execute if entity @s[tag=ch.posteffect.overlayIce] run function ch_effect_temp:post_effect/overlay_ice/tick
 execute if entity @s[tag=ch.posteffect.shockHoriz] run function ch_effect_temp:post_effect/shock_horizontal/tick

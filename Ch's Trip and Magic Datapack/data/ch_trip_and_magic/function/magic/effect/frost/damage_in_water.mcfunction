@@ -1,6 +1,6 @@
-execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle dust{color:[0.478,1.000,0.965],scale:2} ~ ~0.5 ~ 0.25 0.5 0.25 0. 10
-execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle dust{color:[0.478,1.000,0.965],scale:2} ~ ~0.5 ~ 0.25 0.25 0.25 0. 10
-execute if entity @s[type=slime] run particle dust{color:[0.478,1.000,0.965],scale:2} ~ ~0.5 ~ 0.5 0.5 0.5 0. 10
+execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle freezing ~ ~0.5 ~ 0.25 0.5 0.25 0. 10
+execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle freezing ~ ~0.5 ~ 0.25 0.25 0.25 0. 10
+execute if entity @s[type=slime] run particle freezing ~ ~0.5 ~ 0.5 0.5 0.5 0. 10
 
 execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle snowflake ~ ~0.5 ~ 0.25 0.5 0.25 0. 10
 execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle snowflake ~ ~0.5 ~ 0.25 0.25 0.25 0. 10

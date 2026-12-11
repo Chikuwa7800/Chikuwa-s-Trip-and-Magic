@@ -18,3 +18,4 @@
  scoreboard objectives add ch_effect.posteffect.overlayIce dummy
  scoreboard objectives add ch_effect.posteffect.contrastAsgars dummy
  scoreboard objectives add ch_effect.posteffect.convolveMono dummy
+ scoreboard objectives add ch_effect.posteffect.convolveMonoFade dummy

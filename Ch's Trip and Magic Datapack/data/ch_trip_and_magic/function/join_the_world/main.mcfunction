@@ -12,7 +12,6 @@ execute unless score @s ch_tm_magic_mana_max matches 100..2147483647 run scorebo
 execute unless score @s ch_tm_magic_mana_add matches -2147483648..2147483647 run scoreboard players set @s ch_tm_magic_mana_add 0
 execute unless score @s ch_tm_magic_mana_up matches 0..2147483647 run scoreboard players set @s ch_tm_magic_mana_up 1
 execute unless score @s ch_tm_magic_xp_level_dummy matches 0..2147483647 run scoreboard players set @s ch_tm_magic_xp_level_dummy 0
-tag @a add ch_tm_craive_canuse
 
 function ch_trip_and_magic:set_entity_id
 summon marker ~ ~ ~ {Tags:["ch_tm_entity_id"]}

@@ -1,7 +1,7 @@
 
-execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle dust{color:[0.478,1.000,0.965],scale:2} ~ ~0.5 ~ 0.25 0.5 0.25 0. 10
-execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle dust{color:[0.478,1.000,0.965],scale:2} ~ ~0.5 ~ 0.25 0.25 0.25 0. 10
-execute if entity @s[type=slime] run particle dust{color:[0.478,1.000,0.965],scale:2} ~ ~0.5 ~ 0.5 0.5 0.5 0. 10
+execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle freezing ~ ~0.5 ~ 0.25 0.5 0.25 0. 10
+execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle freezing ~ ~0.5 ~ 0.25 0.25 0.25 0. 10
+execute if entity @s[type=slime] run particle freezing ~ ~0.5 ~ 0.5 0.5 0.5 0. 10
 effect give @s slowness 2 0 false
 playsound minecraft:entity.player.hurt_freeze neutral @a ~ ~ ~ 1 0.8
 damage @s 1 ch_trip_and_magic:effect/frost

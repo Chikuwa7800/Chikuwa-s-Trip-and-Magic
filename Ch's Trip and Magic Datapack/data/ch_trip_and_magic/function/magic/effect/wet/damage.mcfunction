@@ -1,11 +1,8 @@
-execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle dust{color:[0.020,0.051,1.000],scale:2} ~ ~0.5 ~ 0.25 0.5 0.25 0. 5
-execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle splash ~ ~0.5 ~ 0.25 0.5 0.25 0. 5
+execute if entity @s[type=!#ch_trip_and_magic:one_blocks,type=!slime] run particle block{block_state:water} ~ ~0.5 ~ 0.25 0.5 0.25 0. 5
 
-execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle dust{color:[0.020,0.051,1.000],scale:2} ~ ~0.5 ~ 0.25 0.25 0.25 0. 5
-execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle splash ~ ~0.5 ~ 0.25 0.25 0.25 0. 5
+execute if entity @s[type=#ch_trip_and_magic:one_blocks] run particle block{block_state:water} ~ ~0.5 ~ 0.25 0.25 0.25 0. 5
 
-execute if entity @s[type=slime] run particle dust{color:[0.020,0.051,1.000],scale:2} ~ ~0.5 ~ 0.5 0.5 0.5 0. 5
-execute if entity @s[type=slime] run particle splash ~ ~0.5 ~ 0.5 0.5 0.5 0. 5
+execute if entity @s[type=slime] run particle block{block_state:water} ~ ~0.5 ~ 0.5 0.5 0.5 0. 5
 playsound entity.player.swim neutral @a ~ ~ ~ 1 1
 damage @s[type=!enderman] 1 ch_trip_and_magic:effect/wet
 damage @s[type=enderman] 2 ch_trip_and_magic:effect/wet

@@ -1,5 +1,5 @@
-particle cloud ^ ^ ^-0.5 0 0 0 0. 5 force
 particle poof ^ ^ ^-0.5 0 0 0 0.1 5 force
+particle snowflake ^ ^ ^-0.5 0 0 0 0.1 5 force
 particle crit ^ ^ ^-0.5 0.5 0.5 0.5 0.2 20 force
 particle enchant ^ ^ ^-0.5 0 0 0 1 20 force
 

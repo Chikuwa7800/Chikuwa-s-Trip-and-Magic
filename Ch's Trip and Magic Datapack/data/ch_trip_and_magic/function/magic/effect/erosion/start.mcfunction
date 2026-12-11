@@ -3,6 +3,10 @@
   $execute if score @s ch_tm_magic_erosion_tick matches $(time).. run return fail
  # もしエンティティがレベル5の属性魔法耐性を持っている場合失敗処理
   execute if predicate ch_trip_and_magic:magic/effect/nature_protection run return fail
+ # もしエンティティが盾を構えている場合失敗処理
+  execute if entity @s[tag=ch_tm_using_shield] run return fail
+ # もしエンティティが盾を構えている場合失敗処理
+  execute if entity @s[tag=ch_tm_using_shield] run return fail
  # スコアボードに効果時間代入
   $scoreboard players set @s ch_tm_magic_erosion_tick $(time)
   scoreboard players set @s ch_tm_magic_erosion_tick_dummy 0
