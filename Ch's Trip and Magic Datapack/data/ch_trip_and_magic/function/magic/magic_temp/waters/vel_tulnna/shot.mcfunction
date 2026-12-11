@@ -3,8 +3,8 @@ tag @s add ch_tm_vel_tulnna_shot
 function ch_trip_and_magic:magic/magic_temp/waters/vel_tulnna/prep_3
 
 # エフェクト
- title @s times 0t 1t 3t
- title @s title {"font":"trip_magic:vfx/others","text":"\uE000",color:"white"}
+ execute if entity @s[type=player] run function ch_effect_temp:post_effect/vel_tulnna/play
+ execute if entity @s[type=player] run function ch_effect_temp:post_effect/shock_horizontal/play
  particle flash{color:-13663489} ^ ^ ^0.1
  function ch_trip_and_magic:magic/magic_temp/waters/vel_tulnna/effect
 

@@ -19,14 +19,15 @@ void main()
             texCoord
         );
 
-    color.rgb =
-        (color.rgb - 0.5)
-        * Strength
-        + 0.5;
+    float contrast =
+        Strength;
 
-    fragColor =
-        vec4(
-            clamp(color.rgb, 0.0, 1.0),
-            color.a
+    color.rgb =
+        smoothstep(
+            vec3(0.5 - contrast * 0.2),
+            vec3(0.5 + contrast * 0.2),
+            color.rgb
         );
+
+    fragColor = color;
 }

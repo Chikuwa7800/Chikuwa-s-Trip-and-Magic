@@ -7,8 +7,5 @@ playsound entity.firework_rocket.blast player @a ~ ~ ~ 2 1
 particle electric_spark ~ ~ ~ 5 5 5 0 200 force
 particle flash{color:[1.0,1.0,1.0,1]} ~ ~ ~ 0 0 0 1 1 force
 effect give @e[distance=..5,tag=!ch_tm_magic_ts_pl,tag=!ch_tm_using_shield] slowness 1 2
-title @s times 0t 1t 4t
-title @s title {"font":"trip_magic:vfx/others","text":"\uE000",color:"white"}
-title @a[distance=..5,tag=!ch_tm_magic_ts_pl] times 0t 10t 5t
-title @a[distance=..5,tag=!ch_tm_magic_ts_pl] title {"font":"trip_magic:vfx/others","text":"\uE000",color:"white"}
+execute as @a[distance=..5] run function ch_effect_temp:post_effect/convolve_mono/play
 tag @s remove ch_tm_magic_ts_pl

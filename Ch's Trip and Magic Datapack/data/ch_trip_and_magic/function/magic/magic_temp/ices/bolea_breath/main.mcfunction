@@ -1,3 +1,4 @@
+execute if entity @s[type=player] run function ch_effect_temp:post_effect/vinette_ice/play
 scoreboard players add @s ch_tm_magic_bolea_tick 1
 execute anchored eyes positioned ^ ^ ^0.01 positioned ~ ~-0.45 ~ run function ch_trip_and_magic:magic/magic_temp/ices/bolea_breath/particle
 execute if score @s ch_tm_magic_bolea_tick matches 1.. anchored eyes positioned ^ ^ ^1.5 positioned ~ ~-0.45 ~ positioned ~-1 ~-0.5 ~-1 as @e[dx=2,dy=1,dz=2,type=!#ch_trip_and_magic:cannot_hurt_entities] positioned ~2 ~1 ~2 positioned ^ ^ ^-1.5 unless score @s ch_tm_entity_id = @n[tag=ch_tm_bolea_pl] ch_tm_entity_id run function ch_trip_and_magic:magic/magic_temp/ices/bolea_breath/damage_high

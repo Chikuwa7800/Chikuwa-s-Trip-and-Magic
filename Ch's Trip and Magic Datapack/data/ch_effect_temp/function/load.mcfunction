@@ -8,6 +8,7 @@
 
 # posteffect
  scoreboard objectives add ch_effect.posteffect.shockHoriz dummy
+ scoreboard objectives add ch_effect.posteffect.shockHorizSmall dummy
  scoreboard objectives add ch_effect.posteffect.shockVert dummy
  scoreboard objectives add ch_effect.posteffect.inverse dummy
  scoreboard objectives add ch_effect.posteffect.blurRadical dummy

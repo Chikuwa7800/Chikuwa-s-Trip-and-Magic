@@ -1,5 +1,7 @@
 playsound trip_magic:magic.bolt.asgars_crush.crush player @a ~ ~ ~ 3 1
 function ch_effect_temp:vfx/lightning_crush_large/play
+execute as @a[distance=..25] run function ch_effect_temp:post_effect/contrast_asgars/play
+execute as @a[distance=..25] run function ch_effect_temp:post_effect/shock_vertical/play
 particle flash{color:-458824} ~ ~ ~ 0.0 0.0 0.0 0 1 force
 particle electric_spark ~ ~ ~ 0.5 0.5 0.5 0 20 force
 particle end_rod ~ ~ ~ 0.5 0.5 0.5 0 10 force

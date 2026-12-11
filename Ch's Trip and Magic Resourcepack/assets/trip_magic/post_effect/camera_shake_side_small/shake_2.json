@@ -1,0 +1,63 @@
+{
+    "targets": { 
+        "swap": {} 
+    },
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/camera_shake",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                }
+            ],
+
+            "output": "swap",
+
+            "uniforms": {
+                "ShakeConfig": [
+                    {
+                        "name": "Offset",
+                        "type": "vec2",
+                        "value": [0.125, 0]
+                    },
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 10.0
+                    }
+                ]
+            }
+        },
+        {
+            "vertex_shader": "minecraft:core/screentriangle",
+            "fragment_shader": "trip_magic:post/camera_shake",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "swap"
+                }
+            ],
+
+            "output": "minecraft:main",
+
+            "uniforms": {
+                "ShakeConfig": [
+                    {
+                        "name": "Offset",
+                        "type": "vec2",
+                        "value": [0.125, 0]
+                    },
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 10.0
+                    }
+                ]
+            }
+        }
+    ]
+}

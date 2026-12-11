@@ -18,17 +18,17 @@
                     {
                         "name": "RedMatrix",
                         "type": "vec3",
-                        "value": [ 0.0, 0.0, 0.0 ]
+                        "value": [ 0.25, 0.25, 0.25 ]
                     },
                     {
                         "name": "GreenMatrix",
                         "type": "vec3",
-                        "value": [ 0.0, 0.0, 0.0 ]
+                        "value": [ 0.25, 0.25, 0.25 ]
                     },
                     {
                         "name": "BlueMatrix",
                         "type": "vec3",
-                        "value": [ 0.0, 0.0, 0.0 ]
+                        "value": [ 0.25, 0.25, 0.25 ]
                     }
                 ]
             }
