@@ -16,4 +16,9 @@
   execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^1.5 ^ 0.35 0.35 0.35 0 17 force
   execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^2.5 ^ 0.25 0.25 0.25 0 15 force
   execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^3.5 ^ 0.125 0.125 0.125 0 12 force
+  execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^4.5 ^ 0.125 0.125 0.125 0 12 force
+  execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^5.5 ^ 0.125 0.125 0.125 0 12 force
+  execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^6.5 ^ 0.125 0.125 0.125 0 12 force
+  execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^7.5 ^ 0.125 0.125 0.125 0 12 force
+  execute if entity @s[scores={ch_effect_vfx_timer=15..}] run particle block{block_state:oak_log} ^ ^8.5 ^ 0.125 0.125 0.125 0 12 force
   execute if entity @s[scores={ch_effect_vfx_timer=15..}] run kill @s

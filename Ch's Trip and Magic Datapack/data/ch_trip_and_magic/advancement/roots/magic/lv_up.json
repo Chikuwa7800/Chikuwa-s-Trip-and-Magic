@@ -17,21 +17,72 @@
   },
   "parent": "ch_trip_and_magic:roots/magic/spell_book",
   "criteria": {
-    "root": {
+    "lv2": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "components": {
-      "minecraft:custom_data": {
-        
-        "item_type": "item_core",
-        "core_type": "element_core_upgrade_lv1"
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "spell_level":["1","2"]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lv3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "spell_level":["1","2","3"]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lv4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "spell_level":["1","2","3","4"]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lv5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "spell_level":["1","2","3","4","5"]
               }
             }
           }
         ]
       }
     }
-  }
+  },
+  "requirements": [
+    ["lv2","lv3","lv4","lv5"]
+  ]
 }

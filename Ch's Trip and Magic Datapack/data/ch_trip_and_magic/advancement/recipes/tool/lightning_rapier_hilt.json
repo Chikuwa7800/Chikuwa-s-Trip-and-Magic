@@ -1,19 +1,12 @@
 {
   "criteria": {
     "bolt": {
-      "trigger": "minecraft:inventory_changed",
+      "trigger": "minecraft:tick",
       "conditions": {
-        "items": [
-          {
-            "predicates": {
-              "custom_data": {
-                "item_type": "item_material",
-                "material_type": "element_core",
-                "item_condition": "bolt"
-              }
-            }
-          }
-        ]
+        "player": {
+          "type": "weather_check",
+          "thundering": true
+        }
       }
     }
   },

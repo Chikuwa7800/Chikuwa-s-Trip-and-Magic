@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "slots": {
+      "weapon.mainhand": {
+        "predicates": {
+          "minecraft:custom_data": {
+                "item_type": "equipment",
+                "equipment_type": "scroll",
+                "item_condition": "teleportation_scroll"
+          }
+        }
+      }
+    }
+  }
+}

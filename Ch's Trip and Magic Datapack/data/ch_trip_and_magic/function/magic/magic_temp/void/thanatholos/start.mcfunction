@@ -1,4 +1,6 @@
 tag @s add ch_tm_thantholos_pl
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.void2
 execute anchored eyes positioned ^ ^ ^1.5 run particle sweep_attack ~ ~-0.5 ~ 0 0 0 1 1
 execute anchored eyes positioned ^ ^ ^1.5 run particle dust{color:[0.157,0.000,0.278],scale:1} ~ ~-0.5 ~ 1.5 0 1.5 1 50
 playsound trip_magic:magic.void.thanatholos player @a ~ ~ ~ 1 1

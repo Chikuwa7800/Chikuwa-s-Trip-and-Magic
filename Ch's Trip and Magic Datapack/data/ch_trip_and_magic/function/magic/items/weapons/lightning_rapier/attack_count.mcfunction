@@ -1,4 +1,6 @@
 advancement revoke @s only ch_trip_and_magic:magic/attacked_lightning_rapier
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.bolt_attack
 tag @s add ch_tm_magic_lightning_rapier_pl
 function ch_trip_and_magic:magic/items/weapons/lightning_rapier/item_damage/start {"amount": 5}
 function ch_trip_and_magic:magic/items/weapons/lightning_rapier/over_heat

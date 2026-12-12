@@ -13,7 +13,9 @@
             "over_heated": false
           },
           "minecraft:damage": {
-            "damage": 100
+            "damage": {
+              "min": 99
+            }
           }
         }
       }

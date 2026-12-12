@@ -20,8 +20,30 @@
       "property": "keybind_down",
       "keybind": "key.use",
       "on_true": {
-        "type": "model",
-        "model": "trip_magic:item/magic_staff/elder_wizard_wand_in_hand_casting"
+        "type": "select",
+        "property": "display_context",
+        "cases": [
+          {
+            "model": {
+              "type": "model",
+              "model": "trip_magic:item/magic_staff/elder_wizard_wand_in_hand"
+            },
+            "when": [
+              "thirdperson_lefthand",
+              "thirdperson_righthand"
+            ]
+          },
+          {
+            "model": {
+              "type": "model",
+              "model": "trip_magic:item/magic_staff/elder_wizard_wand_in_hand_casting"
+            },
+            "when": [
+              "firstperson_lefthand",
+              "firstperson_righthand"
+            ]
+          }
+        ]
       },
       "on_false": {
         "type": "model",

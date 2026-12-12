@@ -1,5 +1,7 @@
 tag @s add ch_trip_and_magic_wakame_sword_boom
 tag @s add ch_trip_and_magic_wakame_sword_boom_cooldown
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.wakame2
 
 scoreboard players remove @s ch_tm_magic_mana 5
 

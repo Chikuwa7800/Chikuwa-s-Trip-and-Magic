@@ -29,6 +29,9 @@
         "color": "white",
         "italic": false
       },
+      "custom_data":{
+        "item_type": "magic_crafting_table"
+      },
       "minecraft:lore": [
         {
           "translate": "item_lore.magic_crafting_table.up",

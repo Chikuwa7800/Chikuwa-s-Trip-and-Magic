@@ -1,5 +1,7 @@
 playsound entity.player.splash.high_speed player @a ~ ~ ~ 1 1
 playsound entity.player.splash player @a ~ ~ ~ 1 0.5
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.wakame1
 
 particle splash ~ ~ ~ 0.5 1 0.5 1 200 force
 particle falling_water ~ ~ ~ 0.5 0.5 0.5 1 300 force

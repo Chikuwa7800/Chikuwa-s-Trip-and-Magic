@@ -138,6 +138,7 @@
  scoreboard objectives add ch_tm_magic_llyr_tick dummy
  scoreboard objectives add ch_tm_magic_llyr_cooldown dummy
  scoreboard objectives add ch_tm_magic_verbal_tick dummy
+ scoreboard objectives add ch_tm_magic_verbal_sound_tick dummy
  scoreboard objectives add ch_tm_magic_verbel_cooldown dummy
  scoreboard objectives add ch_tm_magic_casting dummy
  scoreboard objectives add ch_tm_magic_than_damage dummy

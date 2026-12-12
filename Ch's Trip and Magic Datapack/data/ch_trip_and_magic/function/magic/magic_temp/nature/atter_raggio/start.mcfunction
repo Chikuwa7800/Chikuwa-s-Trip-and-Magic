@@ -1,5 +1,6 @@
 tag @s add ch_tm_magic_pl
-
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.nature2
 execute rotated ~ 0 positioned ^ ^ ^3 run playsound trip_magic:magic.nature.wood_bind player @a ~ ~ ~ 2 1
 execute rotated ~ 0 positioned ^ ^ ^3 run playsound trip_magic:magic.nature.atter_ragio player @a ~ ~ ~ 2 1
 execute rotated ~ 0 positioned ^ ^ ^3 run particle dust_pillar{block_state:dirt} ~ ~ ~ 1.5 0 1.5 1 500

@@ -1,1 +1,1 @@
-particle snowflake ~ ~ ~ 0.0 0.0 0.0 0 1
+particle freezing ~ ~ ~ 0.0 0.0 0.0 0 1

@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "minecraft:item_model":"trip_magic:hat/fire"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.use_magic.title"
+    },
+    "description": {
+      "translate": "advancements.magic.use_magic"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "ch_trip_and_magic:roots/magic/spell_book",
+  "criteria": {
+    "root": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "all_of": [
+                        "ch.advancement.useMagic"
+                    ]
+                }
+            }
+        }
+      }
+    }
+  }
+}

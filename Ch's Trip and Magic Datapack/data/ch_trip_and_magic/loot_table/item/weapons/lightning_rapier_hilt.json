@@ -31,7 +31,8 @@
                                     "core_type": "lightning_rapier_hilt"
                                 },
                                 "item_model":"trip_magic:lightning_rapier_hilt",
-                                "rarity":"common"
+                                "rarity":"common",
+                                "max_stack_size": 1
                             }
                         }
                     ]

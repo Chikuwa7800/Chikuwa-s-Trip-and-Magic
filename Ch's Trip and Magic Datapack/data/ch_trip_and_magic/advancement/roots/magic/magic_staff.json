@@ -15,24 +15,18 @@
     "show_toast": true,
     "announce_to_chat": true
   },
-  "parent": "ch_trip_and_magic:roots/magic/magic_crafting_table",
+  "parent": "ch_trip_and_magic:roots/magic/spell_book",
   "criteria": {
     "root": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "components": {
+            "predicates": {
               "minecraft:custom_data": {
-        
-        "item_type": "weapon",
-        "item_condition": [
-          "none",
-          {}
-        ],
-        "material": "emerald",
-        "weapon_type": "magic_staff"
-      }
+                "item_type": "weapon",
+                "weapon_type": "magic_staff"
+              }
             }
           }
         ]

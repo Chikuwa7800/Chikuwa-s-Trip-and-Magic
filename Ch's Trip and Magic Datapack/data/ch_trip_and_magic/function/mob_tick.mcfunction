@@ -9,7 +9,6 @@ execute if entity @s[tag=ch_tm_spell_charging,tag=!ch_tm_spell_charged_lv3,tag=!
 execute if entity @s[tag=ch_tm_magic_crafting_table_start,type=armor_stand] rotated 0 0 run function ch_trip_and_magic:magic/block/magic_crafting_table/start
 
 execute if entity @s[tag=ch_magic_lightning_sword_pl] run function ch_trip_and_magic:magic/magic_temp/bolts/lightning_sword/main_pl
-execute if entity @s[tag=ch_tm_gust_pl] run function ch_trip_and_magic:magic/magic_temp/nature/gust_burst/main
 execute if entity @s[tag=ch_tm_bolea_pl] run function ch_trip_and_magic:magic/magic_temp/ices/bolea_breath/main
 execute if entity @s[tag=ch_tm_cryo_pl] run function ch_trip_and_magic:magic/magic_temp/ices/cryo_stasis/main
 execute if entity @s[tag=ch_tm_vel_tulnna] run function ch_trip_and_magic:magic/magic_temp/waters/vel_tulnna/main_pl

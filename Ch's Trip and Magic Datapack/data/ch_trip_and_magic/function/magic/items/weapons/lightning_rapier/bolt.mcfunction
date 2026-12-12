@@ -1,4 +1,6 @@
 advancement revoke @s only ch_trip_and_magic:magic/using_lightning_rapier
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.bolt_breath
 tag @s add ch_tm_lightning_rapier_bolt_pl
 execute anchored eyes positioned ^ ^-0.25 ^ run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/bolt_straight/start
 function ch_trip_and_magic:magic/items/weapons/lightning_rapier/item_damage/start {"amount": 2}

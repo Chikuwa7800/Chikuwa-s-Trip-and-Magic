@@ -37,3 +37,8 @@ execute as @e[tag=ch_tm_magic_crafting_table_crafting_magic_book_ice_lv5] at @s 
 execute as @e[tag=ch_tm_magic_crafting_table_crafting_magic_book_nature_lv5] at @s run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_5/nature/craft_tick
 execute as @e[tag=ch_tm_magic_crafting_table_crafting_magic_book_void_lv5] at @s run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_5/void/craft_tick
 execute as @e[tag=ch_tm_magic_crafting_table_crafting_magic_book_water_lv5] at @s run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/element_core_to_lv_5/water/craft_tick
+
+execute as @e[tag=ch_tm_magic_crafting_table_crafting_lightning_rapier] at @s run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/lightning_rapier/craft_tick
+execute as @e[tag=ch_tm_magic_crafting_table_crafting_spike_wand] at @s run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/spike_wand/craft_tick
+
+execute as @e[tag=ch_tm_magic_crafting_table_crafting_upgrade_scroll_teleportation] at @s run function ch_trip_and_magic:magic/block/magic_crafting_table/craft/items/upgrade_scroll/teleportation_scroll/craft_tick

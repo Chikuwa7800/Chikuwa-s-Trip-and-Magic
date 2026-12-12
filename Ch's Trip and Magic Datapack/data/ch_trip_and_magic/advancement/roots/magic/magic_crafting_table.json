@@ -22,8 +22,10 @@
       "conditions": {
         "items": [
           {
-            "components": {
-              "minecraft:item_model":"trip_magic:magic_crafting_table"
+            "predicates": {
+              "custom_data":{
+                "item_type": "magic_crafting_table"
+              }
             }
           }
         ]

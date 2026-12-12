@@ -1,0 +1,43 @@
+{
+    "type": "generic",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "clock",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "item_name": {
+                                    "translate": "item.wood_wand"
+                                },
+                                "lore": [
+                                    {
+                                        "translate": "item_lore.item_core.wood_wand",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
+                                        "translate": "item_lore.magic_crafting_table.core",
+                                        "color": "gray",
+                                        "italic": false
+                                    }
+                                ],
+                                "minecraft:custom_data": {
+                                    "item_type": "item_core",
+                                    "core_type": "wood_wand"
+                                },
+                                "item_model":"trip_magic:wood_wand",
+                                "rarity":"common",
+                                "max_stack_size": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -37,17 +37,7 @@
                     "italic": false
                   },
                   {
-                    "translate": "key.mouse.right",
-                    "extra": [
-                      {
-                        "translate": "colon",
-                        "extra": [
-                          {
-                            "translate": "item_skill.magic.ice.lv1"
-                          }
-                        ]
-                      }
-                    ],
+                    "translate": "item_skill.magic.ice.lv1",
                     "color": "gray",
                     "italic": false
                   },

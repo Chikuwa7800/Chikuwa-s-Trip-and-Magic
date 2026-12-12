@@ -1,0 +1,25 @@
+{
+    "model": {
+        "type": "select",
+        "property": "minecraft:display_context",
+        "cases": [
+            {
+                "when": [
+                    "firstperson_lefthand",
+                    "firstperson_righthand",
+                    "thirdperson_lefthand",
+                    "thirdperson_righthand"
+                ],
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "trip_magic:item/wood_wand_in_hand"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "trip_magic:item/wood_wand"
+        }
+    },
+    "hand_animation_on_swap": true
+}

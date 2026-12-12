@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "minecraft:item_model":"trip_magic:spell_book/lv_3/fire_spell_book"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.use_lv3_magic.title"
+    },
+    "description": {
+      "translate": "advancements.magic.use_lv3_magic"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "ch_trip_and_magic:roots/magic/use_magic",
+  "criteria": {
+    "root": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt3",
+                        "ch.advancement.useMagic.fire3",
+                        "ch.advancement.useMagic.ice3",
+                        "ch.advancement.useMagic.nature3",
+                        "ch.advancement.useMagic.void3",
+                        "ch.advancement.useMagic.water3"
+                    ]
+                }
+            }
+        }
+      }
+    }
+  }
+}

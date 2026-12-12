@@ -1,16 +1,7 @@
 {
     "model": {
-        "type": "condition",
-        "property": "keybind_down",
-        "keybind": "key.use",
-        "on_true": {
-            "type": "minecraft:model",
-            "model": "trip_magic:item/magic_staff/temp_casting"
-        },
-        "on_false": {
-            "type": "minecraft:model",
-            "model": "trip_magic:item/magic_staff/temp"
-        }
+        "type": "minecraft:model",
+        "model": "trip_magic:item/magic_staff/temp"
     },
     "hand_animation_on_swap": true
 }

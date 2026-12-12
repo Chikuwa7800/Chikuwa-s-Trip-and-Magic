@@ -1,5 +1,7 @@
 tag @s add ch_tm_fangs_staff_defense_pl
 tag @s add ch_tm_fangs_attack_cooldown
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.fangs_defense
 summon marker ^ ^ ^ {Tags:["ch_tm_fangs_staff_defense_marker","ch_tm_fangs_staff_defense_marker_1"]}
 summon marker ^ ^ ^ {Tags:["ch_tm_fangs_staff_defense_marker","ch_tm_fangs_staff_defense_marker_2"]}
 summon marker ^ ^ ^ {Tags:["ch_tm_fangs_staff_defense_marker","ch_tm_fangs_staff_defense_marker_3"]}

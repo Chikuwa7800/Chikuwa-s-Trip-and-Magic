@@ -1,0 +1,2 @@
+execute if entity @s[tag=ch_tm_has_teleport_location,gamemode=!creative,gamemode=!spectator,predicate=ch_trip_and_magic:magic/scroll/teleportation_scroll_mainhand] run return run item modify entity @s weapon.mainhand {"type":"set_count",add:true,count:-1}
+execute if entity @s[tag=ch_tm_has_teleport_location,gamemode=!creative,gamemode=!spectator,predicate=!ch_trip_and_magic:magic/scroll/teleportation_scroll_mainhand] run item modify entity @s weapon.offhand {"type":"set_count",add:true,count:-1}

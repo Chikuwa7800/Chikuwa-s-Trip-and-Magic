@@ -4,3 +4,5 @@ playsound item.trident.riptide_1 player @a ~ ~ ~ 1 1
 execute anchored eyes positioned ^ ^ ^0.001 run particle poof ~ ~ ~ 0 0 0 0.5 10 force
 execute anchored eyes positioned ^ ^ ^0.001 run particle falling_spore_blossom ~ ~ ~ 0.25 0.25 0.25 0.5 10 force
 
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.nature1

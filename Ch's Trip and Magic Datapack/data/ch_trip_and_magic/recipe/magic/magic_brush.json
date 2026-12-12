@@ -2,12 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    "@X",
-    "#@"
+    "%X%",
+    " @ ",
+    " # "
   ],
   "key": {
-    "X": "minecraft:brush",
+    "X": "minecraft:feather",
     "@": "minecraft:amethyst_shard",
+    "%": "minecraft:lapis_lazuli",
     "#": "minecraft:stick"
   },
   "result": {
@@ -33,7 +35,8 @@
         "core_type": "magic_brush"
       },
       "item_model":"trip_magic:magic_brush",
-      "rarity":"common"
+      "rarity":"common",
+      "max_stack_size": 16
     }
   }
 }

@@ -1,4 +1,6 @@
 tag @s add ch_tm_magic_ts_pl
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.bolt2
 execute as @e[distance=..5,tag=!ch_tm_magic_ts_pl,type=!#ch_trip_and_magic:cannot_hurt_entities] at @s run damage @s 10 ch_trip_and_magic:magic/bolts_lv2 by @n[tag=ch_tm_magic_ts_pl]
 execute as @e[distance=..5,tag=!ch_tm_magic_ts_pl,tag=!ch_tm_using_shield,type=!#ch_trip_and_magic:cannot_hurt_entities] at @s run function ch_trip_and_magic:magic/effect/electro/start {"time":"8"}
 function ch_effect_temp:vfx/electro_flash/play

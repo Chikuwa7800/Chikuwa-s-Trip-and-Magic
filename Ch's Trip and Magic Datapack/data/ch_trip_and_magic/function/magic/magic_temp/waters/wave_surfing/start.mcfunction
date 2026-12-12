@@ -1,4 +1,6 @@
 tag @s add ch_tm_wave_surfing_pl
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.water2
 playsound entity.wither.shoot player @a ~ ~ ~ 1 1
 playsound entity.horse.step player @a ~ ~ ~ 1 1
 playsound entity.evoker.cast_spell player @a ~ ~ ~ 1 2

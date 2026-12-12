@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "ice": {
+      "trigger": "location",
+      "conditions": {
+        "player": {
+          "type": "location_check",
+          "predicate": {
+            "biomes": "ice_caves"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ch_trip_and_magic:magic/wood_wand"
+    ]
+  },
+  "sends_telemetry_event": false
+}

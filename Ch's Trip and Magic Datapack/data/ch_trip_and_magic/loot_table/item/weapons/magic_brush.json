@@ -31,7 +31,8 @@
                                     "core_type": "magic_brush"
                                 },
                                 "item_model":"trip_magic:magic_brush",
-                                "rarity":"common"
+                                "rarity":"common",
+                                "max_stack_size": 16
                             }
                         }
                     ]

@@ -8,8 +8,8 @@
    $scoreboard players set @s ch_tm_magic_lightning_rapier_add $(amount)
   # 演算
    scoreboard players operation @s ch_tm_magic_lightning_rapier += @s ch_tm_magic_lightning_rapier_add
-  # 演算結果が101以上なら100にする
-   execute if score @s ch_tm_magic_lightning_rapier matches 101.. run scoreboard players set @s ch_tm_magic_lightning_rapier 100
+  # 演算結果が100以上なら99にする
+   execute if score @s ch_tm_magic_lightning_rapier matches 100.. run scoreboard players set @s ch_tm_magic_lightning_rapier 99
 
  # アイテムに代入
   # 代替エンティティ召喚

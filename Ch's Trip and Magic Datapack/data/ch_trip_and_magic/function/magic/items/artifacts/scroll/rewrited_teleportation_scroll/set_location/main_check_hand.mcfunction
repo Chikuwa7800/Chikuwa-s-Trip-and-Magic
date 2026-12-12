@@ -1,0 +1,2 @@
+execute if predicate ch_trip_and_magic:magic/scroll/rewritten_teleportation_scroll_mainhand run function ch_trip_and_magic:magic/items/artifacts/scroll/rewrited_teleportation_scroll/set_location/item_set_mainhand
+execute unless predicate ch_trip_and_magic:magic/scroll/rewritten_teleportation_scroll_mainhand run function ch_trip_and_magic:magic/items/artifacts/scroll/rewrited_teleportation_scroll/set_location/item_set_offhand

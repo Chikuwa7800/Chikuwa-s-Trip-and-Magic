@@ -27,21 +27,29 @@
             },
             "on_true": {
                 "type": "select",
-            "property": "minecraft:display_context",
-            "cases": [
-                {
-                    "when": [
-                        "firstperson_lefthand",
-                        "firstperson_righthand",
-                        "thirdperson_lefthand",
-                        "thirdperson_righthand"
-                    ],
-                    "model": {
-                        "type": "minecraft:model",
-                        "model": "trip_magic:item/magic_weapon/lightning_rapier_using_in_hand"
+                "property": "minecraft:display_context",
+                "cases": [
+                    {
+                        "when": [
+                            "firstperson_lefthand",
+                            "firstperson_righthand"
+                        ],
+                        "model": {
+                            "type": "minecraft:model",
+                            "model": "trip_magic:item/magic_weapon/lightning_rapier_using_in_hand"
+                        }
+                    },
+                    {
+                        "when": [
+                            "thirdperson_lefthand",
+                            "thirdperson_righthand"
+                        ],
+                        "model": {
+                            "type": "minecraft:model",
+                            "model": "trip_magic:item/magic_weapon/lightning_rapier_in_hand"
+                        }
                     }
-                }
-            ],
+                ],
         "fallback": {
             "type": "minecraft:model",
             "model": "trip_magic:item/magic_weapon/lightning_rapier"

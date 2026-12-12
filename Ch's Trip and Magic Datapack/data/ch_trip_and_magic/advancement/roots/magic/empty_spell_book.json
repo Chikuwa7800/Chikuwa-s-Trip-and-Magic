@@ -15,17 +15,15 @@
     "show_toast": true,
     "announce_to_chat": true
   },
-  "parent": "ch_trip_and_magic:roots/magic/magic_staff",
+  "parent": "ch_trip_and_magic:roots/magic/magic_crafting_table",
   "criteria": {
     "root": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "components": {
-      "item_model":"trip_magic:empty_spell_book",
+            "predicates": {
       "minecraft:custom_data": {
-        
         "item_type":"item_core",
         "core_type": "magic_book"
               }

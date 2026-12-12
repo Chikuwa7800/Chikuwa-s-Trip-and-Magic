@@ -1,5 +1,7 @@
 tag @s add ch_tm_fangs_staff_attack_pl
 tag @s add ch_tm_fangs_attack_cooldown
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.fangs_attack
 summon marker ^ ^ ^1 {Tags:["ch_tm_fangs_staff_attack_marker"]}
 summon marker ^ ^ ^1 {Tags:["ch_tm_fangs_staff_attack_marker_eyeline"]}
 tp @e[type=marker,tag=ch_tm_fangs_staff_attack_marker_eyeline,sort=nearest,limit=1] ~ ~ ~ ~ 0

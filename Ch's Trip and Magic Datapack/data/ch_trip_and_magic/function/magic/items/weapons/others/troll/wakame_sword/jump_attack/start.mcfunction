@@ -1,4 +1,6 @@
 effect give @s levitation 1 1 true
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.wakame3
 
 #schedule function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/jump_attack/clear_effect 1t
 

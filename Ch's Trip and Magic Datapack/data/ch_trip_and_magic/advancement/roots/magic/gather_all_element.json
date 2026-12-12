@@ -1,0 +1,137 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "item_model":"trip_magic:element_core/fire"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.gather_all_element.title"
+    },
+    "description": {
+      "translate": "advancements.magic.gather_all_element"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "ch_trip_and_magic:roots/magic/spell_book",
+  "criteria": {
+    "bolt": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "item_condition": "bolt"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fire": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "item_condition": "fire"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "item_condition": "ice"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "nature": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "item_condition": "nature"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "void": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "item_condition": "void"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "water": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                  "item_type": "weapon",
+                  "weapon_type": "magic_book",
+                  "item_condition": "water"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+        "bolt"
+    ],
+    [
+        "fire"
+    ],
+    [
+        "ice"
+    ],
+    [
+        "nature"
+    ],
+    [
+        "void"
+    ],
+    [
+        "water"
+    ]
+  ]
+}

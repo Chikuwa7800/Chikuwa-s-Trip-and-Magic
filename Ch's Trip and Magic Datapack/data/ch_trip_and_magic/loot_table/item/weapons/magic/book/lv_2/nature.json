@@ -18,7 +18,9 @@
                 "use_effects":{
                   "can_sprint": false,
                   "speed_multiplier": 0.5
-                },"minecraft:bundle_contents": [],
+                },
+                "minecraft:bundle_contents": [],
+                "max_stack_size":1,
                 "minecraft:item_name": {
                   "translate": "item.spell_book.nature",
                   "extra": [
@@ -58,42 +60,12 @@
                     "italic": false
                   },
                   {
-                    "translate": "key.mouse.right",
-                    "extra": [
-                      {
-                        "translate": "colon",
-                        "extra": [
-                          {
-                            "translate": "item_skill.magic.nature.lv1"
-                          }
-                        ]
-                      }
-                    ],
+                    "translate": "item_skill.magic.nature.lv1",
                     "color": "gray",
                     "italic": false
                   },
                   {
-                    "translate": "key.keyboard.left.shift",
-                    "extra": [
-                      {
-                        "text": "+",
-                        "extra": [
-                          {
-                            "translate": "key.mouse.right",
-                            "extra": [
-                          {
-                            "translate": "colon",
-                            "extra": [
-                          {
-                            "translate": "item_skill.magic.nature.lv2"
-                          }
-                        ]
-                          }
-                        ]
-                          }
-                        ]
-                      }
-                    ],
+                    "translate": "item_skill.magic.nature.lv2",
                     "color": "gray",
                     "italic": false
                   },

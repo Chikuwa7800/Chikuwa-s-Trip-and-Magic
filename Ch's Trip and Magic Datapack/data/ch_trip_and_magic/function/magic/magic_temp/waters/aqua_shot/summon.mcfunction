@@ -2,3 +2,5 @@ execute anchored eyes positioned ^ ^ ^0.001 run function ch_trip_and_magic:magic
 
 playsound item.bucket.empty player @a ~ ~ ~ 1 0.25
 execute anchored eyes positioned ^ ^ ^0.001 run particle splash ~ ~ ~ 0 0 0 0.5 50 force
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.water1

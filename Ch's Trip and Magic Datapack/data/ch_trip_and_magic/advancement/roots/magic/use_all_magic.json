@@ -1,0 +1,765 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "minecraft:item_model":"trip_magic:advancement/mana"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.use_all_magic.title"
+    },
+    "description": {
+      "translate": "advancements.magic.use_all_magic"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "ch_trip_and_magic:roots/magic/use_lv5_magic",
+  "criteria": {
+    "bolt1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "bolt2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "bolt3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt3"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "bolt4": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt4"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "bolt5": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt5"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fire1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fire1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fire2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fire2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fire3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fire3"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fire4": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fire4"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fire5": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fire5"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "ice1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.ice1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "ice2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.ice2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "ice3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.ice3"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "ice4": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.ice4"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "ice5": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.ice5"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "nature1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.nature1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "nature2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.nature2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "nature3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.nature3"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "nature4": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.nature4"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "nature5": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.nature5"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "void1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.void1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "void2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.void2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "void3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.void3"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "void4": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.void4"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "void5": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.void5"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "water1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.water1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "water2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.water2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "water3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.water3"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "water4": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.water4"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "water5": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.water5"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "bolt_attack": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt_attack"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "bolt_breath": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.bolt_breath"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fangs_attack": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fangs_attack"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "fangs_defense": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.fangs_defense"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "teleport": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.teleport"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "verbel_glacis": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.verbel_glacis"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "wakame1": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.wakame1"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "wakame2": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.wakame2"
+                    ]
+                }
+            }
+        }
+      }
+    },
+    "wakame3": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_tags": {
+                    "any_of": [
+                        "ch.advancement.useMagic.wakame3"
+                    ]
+                }
+            }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+        "bolt1"
+    ],
+    [
+        "bolt2"
+    ],
+    [
+        "bolt3"
+    ],
+    [
+        "bolt4"
+    ],
+    [
+        "bolt5"
+    ],
+    [
+        "fire1"
+    ],
+    [
+        "fire2"
+    ],
+    [
+        "fire3"
+    ],
+    [
+        "fire4"
+    ],
+    [
+        "fire5"
+    ],
+    [
+        "ice1"
+    ],
+    [
+        "ice2"
+    ],
+    [
+        "ice3"
+    ],
+    [
+        "ice4"
+    ],
+    [
+        "ice5"
+    ],
+    [
+        "nature1"
+    ],
+    [
+        "nature2"
+    ],
+    [
+        "nature3"
+    ],
+    [
+        "nature4"
+    ],
+    [
+        "nature5"
+    ],
+    [
+        "void1"
+    ],
+    [
+        "void2"
+    ],
+    [
+        "void3"
+    ],
+    [
+        "void4"
+    ],
+    [
+        "void5"
+    ],
+    [
+        "water1"
+    ],
+    [
+        "water2"
+    ],
+    [
+        "water3"
+    ],
+    [
+        "water4"
+    ],
+    [
+        "water5"
+    ],
+    [
+        "wakame1"
+    ],
+    [
+        "wakame2"
+    ],
+    [
+        "wakame3"
+    ],
+    [
+        "fangs_attack"
+    ],
+    [
+        "fangs_defense"
+    ],
+    [
+        "bolt_attack"
+    ],
+    [
+        "bolt_breath"
+    ],
+    [
+        "teleport"
+    ],
+    [
+        "verbel_glacis"
+    ]
+  ]
+}

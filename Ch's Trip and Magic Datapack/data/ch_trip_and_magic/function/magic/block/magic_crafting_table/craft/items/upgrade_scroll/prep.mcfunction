@@ -1,0 +1,3 @@
+tag @s add ch_tm_magic_crafting_table_prep_upgrade_scroll
+item modify entity @p[predicate=ch_trip_and_magic:magic/craft/magic_brush,gamemode=!creative,gamemode=!spectator] weapon.mainhand {type:"set_count",add:true,count:-1}
+execute at @n[tag=aj.global.node.core] run summon item_display ~ ~0.1 ~ {shadow_radius:0.25,brightness:{sky:15,block:10},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[0.25f,0.25f,0.25f]},teleport_duration:1,item:{id:command_block,components:{"minecraft:item_model":"trip_magic:magic_brush"}},Tags:["ch_tm_magic_crafting_table_item_display","ch_tm_magic_crafting_table_core_item_display_magic_brush","ch_tm_magic_crafting_table_core_item_display"]}

@@ -1,5 +1,6 @@
-clear @p[nbt={SelectedItem:{components:{ "minecraft:custom_data":{"item_type": "item_material","material_type": "element_core","item_condition": "fire"}}}},gamemode=!creative,gamemode=!spectator] command_block[custom_data={ "item_type": "item_material","material_type": "element_core","item_condition": "fire"}] 1
+item modify entity @p[predicate=ch_trip_and_magic:magic/craft/material/element_core/fire,gamemode=!creative,gamemode=!spectator] weapon.mainhand {type:"set_count",add:true,count:-1}
 playsound trip_magic:block.magic_crafting_table.collected_item block @a
 particle enchant ~ ~ ~ 0.25 0.125 0.25 0. 25
 tag @s add ch_tm_magic_crafting_table_cannot_contact
+tag @s remove ch_tm_magic_crafting_table_prep_magic_book
 tag @s add ch_tm_magic_crafting_table_crafting_magic_book_fire

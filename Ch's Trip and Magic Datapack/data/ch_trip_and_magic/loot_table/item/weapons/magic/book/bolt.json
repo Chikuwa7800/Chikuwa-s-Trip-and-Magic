@@ -18,7 +18,9 @@
                 "use_effects":{
                   "can_sprint": false,
                   "speed_multiplier": 0.5
-                },"minecraft:bundle_contents": [],
+                },
+                "minecraft:bundle_contents": [],
+                "max_stack_size":1,
                 "minecraft:item_name": {
                   "translate": "item.spell_book.bolt",
                   "extra": [
@@ -53,17 +55,7 @@
                     "italic": false
                   },
                   {
-                    "translate": "key.mouse.right",
-                    "extra": [
-                      {
-                        "translate": "colon",
-                        "extra": [
-                          {
-                            "translate": "item_skill.magic.bolt.lv1"
-                          }
-                        ]
-                      }
-                    ],
+                    "translate": "item_skill.magic.bolt.lv1",
                     "color": "gray",
                     "italic": false
                   },

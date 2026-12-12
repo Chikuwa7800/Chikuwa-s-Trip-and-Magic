@@ -360,6 +360,26 @@
       }
     ]
   },
+  "magic.ice.ded_moroz.spell":{
+    "sounds": [
+      "trip_magic:magic/spell/ice/ded_moroz_spell"
+    ]
+  },
+  "magic.ice.ded_moroz.start":{
+    "sounds": [
+      {
+        "name": "trip_magic:magic/spell/ice/ded_moroz_start"
+      }
+    ]
+  },
+  "magic.ice.ded_moroz.loop":{
+    "sounds": [
+      {
+        "name": "trip_magic:magic/spell/ice/ded_moroz_loop",
+        "weight": 1
+      }
+    ]
+  },
   "magic.ice.verbel_glaicis.start":{
     "sounds": [
       {
@@ -440,6 +460,12 @@
     "sounds": [
       "trip_magic:magic/spell/void/thanatholos1",
       "trip_magic:magic/spell/void/thanatholos2"
+    ]
+  },
+  "magic.void.oblivion":{
+    "sounds": [
+      "trip_magic:magic/spell/void/oblivion1",
+      "trip_magic:magic/spell/void/oblivion2"
     ]
   },
   "magic.void.erebos_nova.start": {

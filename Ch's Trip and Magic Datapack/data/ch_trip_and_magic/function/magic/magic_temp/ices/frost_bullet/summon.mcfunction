@@ -3,3 +3,5 @@ execute anchored eyes positioned ^ ^ ^0.001 run function ch_trip_and_magic:magic
 playsound entity.player.hurt_freeze player @a ~ ~ ~ 1 1.5
 execute anchored eyes positioned ^ ^ ^0.001 run particle snowflake ~ ~ ~ 0 0 0 0.1 10 force
 
+tag @s add ch.advancement.useMagic
+tag @s add ch.advancement.useMagic.ice1
