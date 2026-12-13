@@ -1,0 +1,1 @@
+$advancement grant @p[scores={ch_tm_entity_id=$(owner)}] only ch_trip_and_magic:roots/magic/hit_five_mobs_by_inferno_burst

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "item_model":"trip_magic:spell_book/lv_5/water_spell_book"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.kill_by_vel_tulnna_from_far.title"
+    },
+    "description": {
+      "translate": "advancements.magic.kill_by_vel_tulnna_from_far"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "ch_trip_and_magic:roots/magic/use_lv5_magic",
+  "criteria": {
+    "root": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+            "tags": [
+                {
+                    "expected": true,
+                    "id": "ch_trip_and_magic:magic/waters_lv5"
+                }
+            ]
+        },
+        "entity": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "distance": {
+                    "horizontal": {
+                        "min": 50
+                    }
+                }
+            }
+        }
+      }
+      }
+    },
+    "rewards": {
+    "experience": 50
+  }
+}

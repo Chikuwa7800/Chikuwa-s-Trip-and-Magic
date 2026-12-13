@@ -3,7 +3,7 @@
     "icon": {
       "id": "minecraft:stick",
       "components": {
-        "item_model":"trip_magic:spell_book/bolt_spell_book"
+        "item_model":"trip_magic:spell_book/fire_spell_book"
       }
     },
     "title": {

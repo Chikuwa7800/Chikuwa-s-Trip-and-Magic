@@ -9,6 +9,10 @@
                             {
                                 "expected": false,
                                 "id": "#ch_trip_and_magic:magic_element_damage"
+                            },
+                            {
+                                "expected": false,
+                                "id": "minecraft:wither"
                             }
                         ]
                     },

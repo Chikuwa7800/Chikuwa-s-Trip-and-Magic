@@ -9,4 +9,4 @@
   execute if entity @s[scores={ch_effect_vfx_timer=15}] run data modify entity @s transformation."scale" set value [1f,1f,1f]
   execute if entity @s[scores={ch_effect_vfx_timer=26}] run data modify entity @s transformation."scale" set value [0f,0f,0f]
  #消去
-  execute if entity @s[scores={ch_effect_vfx_timer=26..}] run kill @s
+  execute if entity @s[scores={ch_effect_vfx_timer=36..}] run kill @s

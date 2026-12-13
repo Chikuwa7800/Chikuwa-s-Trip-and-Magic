@@ -1,0 +1,99 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "item_model":"trip_magic:magic_weapons/lightning_rapier"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.hit_by_lightning_bolt_during_charging_lighting_rapier.title"
+    },
+    "description": {
+      "translate": "advancements.magic.hit_by_lightning_bolt_during_charging_lighting_rapier"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "ch_trip_and_magic:roots/magic/magic_crafting_table",
+  "criteria": {
+    "hit_bolt": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player":{
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "slots": {
+                        "weapon.mainhand": {
+                            "items": "clock",
+                            "predicates": {
+                                "custom_data": {
+                                    "item_type": "weapon",
+                                    "item_condition": "normal",
+                                    "weapon_type": "lightning_rapier",
+                                    "item_magic": "true",
+                                    "over_heated":true
+                                }
+                            }
+                        }
+                    }
+            }
+        },
+        "damage": {
+            "blocked": false,
+            "type": {
+                "tags": [
+                    {
+                        "expected": true,
+                        "id": "#ch_trip_and_magic:bolt"
+                    }
+                ]
+            }
+        }
+      }
+      },
+      "hit_lightning": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player":{
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "slots": {
+                        "weapon.mainhand": {
+                            "items": "clock",
+                            "predicates": {
+                                "custom_data": {
+                                    "item_type": "weapon",
+                                    "item_condition": "normal",
+                                    "weapon_type": "lightning_rapier",
+                                    "item_magic": "true",
+                                    "over_heated":true
+                                }
+                            }
+                        }
+                    }
+            }
+        },
+        "damage": {
+            "blocked": false,
+            "type": {
+                "tags": [
+                    {
+                        "expected": true,
+                        "id": "#is_lightning"
+                    }
+                ]
+            }
+        }
+      }
+      }
+    },
+    "requirements": [
+        [
+            "hit_bolt",
+            "hit_lightning"
+        ]
+    ]
+}

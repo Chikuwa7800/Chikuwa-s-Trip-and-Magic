@@ -56,3 +56,6 @@ execute if predicate ch_trip_and_magic:magic/spikes_wand run function ch_trip_an
 
 execute if entity @s[tag=ch_tm_spell_charging] unless predicate ch_trip_and_magic:magic/spell_book/_has run function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/_charge/remove_tag
 execute if entity @s[tag=ch_tm_spikes_charging] unless predicate ch_trip_and_magic:magic/spikes_wand run function ch_trip_and_magic:magic/items/weapons/spike_wand/reset
+
+execute unless block ^ ^ ^0.75 #ch_trip_and_magic:no_collision run tag @s add ch.advancement.nearbyWall
+execute if entity @s[tag=ch.advancement.nearbyWall] if block ^ ^ ^0.75 #ch_trip_and_magic:no_collision run tag @s remove ch.advancement.nearbyWall

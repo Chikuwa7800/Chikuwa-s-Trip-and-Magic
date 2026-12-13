@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "item_model":"trip_magic:spell_book/lv_5/fire_spell_book"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.hit_five_mobs_by_inferno_burst.title"
+    },
+    "description": {
+      "translate": "advancements.magic.hit_five_mobs_by_inferno_burst"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "ch_trip_and_magic:roots/magic/use_lv5_magic",
+  "criteria": {
+    "root": {
+      "trigger": "impossible"
+      }
+    }
+}

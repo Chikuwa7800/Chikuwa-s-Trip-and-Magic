@@ -115,6 +115,9 @@
       }
     }
   },
+  "rewards": {
+    "experience": 50
+  },
   "requirements": [
     [
         "bolt"

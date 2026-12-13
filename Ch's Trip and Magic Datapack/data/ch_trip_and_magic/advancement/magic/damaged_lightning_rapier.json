@@ -1,13 +1,13 @@
 {
     "criteria": {
-        "using":{
-            "trigger": "entity_hurt_player",
-            "conditions": {
-                "player": {
-                    "type": "entity_properties",
-                    "entity": "this",
-                    "predicate": {
-                        "slots": {
+        "hit_bolt": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player":{
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "slots": {
                         "weapon.mainhand": {
                             "items": "clock",
                             "predicates": {
@@ -21,26 +21,64 @@
                             }
                         }
                     }
+            }
+        },
+        "damage": {
+            "blocked": false,
+            "type": {
+                "tags": [
+                    {
+                        "expected": true,
+                        "id": "#ch_trip_and_magic:bolt"
                     }
-                },
-                "damage": {
-                    "blocked": false,
-                    "type": {
-                        "tags": [
-                            {
-                                "expected": false,
-                                "id": "#ch_trip_and_magic:bolt"
-                            },
-                            {
-                                "expected": false,
-                                "id": "#is_lightning"
-                            }
-                        ]
-                    }
-                }
+                ]
             }
         }
+      }
+      },
+      "hit_lightning": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player":{
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "slots": {
+                        "weapon.mainhand": {
+                            "items": "clock",
+                            "predicates": {
+                                "custom_data": {
+                                    "item_type": "weapon",
+                                    "item_condition": "normal",
+                                    "weapon_type": "lightning_rapier",
+                                    "item_magic": "true",
+                                    "over_heated":true
+                                }
+                            }
+                        }
+                    }
+            }
+        },
+        "damage": {
+            "blocked": false,
+            "type": {
+                "tags": [
+                    {
+                        "expected": true,
+                        "id": "#is_lightning"
+                    }
+                ]
+            }
+        }
+      }
+      }
     },
+    "requirements": [
+        [
+            "hit_bolt",
+            "hit_lightning"
+        ]
+    ],
     "rewards": {
         "function": "ch_trip_and_magic:magic/items/weapons/lightning_rapier/charge_by_bolt"
     }

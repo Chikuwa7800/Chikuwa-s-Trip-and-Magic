@@ -643,6 +643,9 @@
       }
     }
   },
+  "rewards": {
+    "experience": 500
+  },
   "requirements": [
     [
         "bolt1"

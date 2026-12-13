@@ -1,5 +1,6 @@
 #タイマー設定
   execute unless entity @s[scores={ch_effect_vfx_timer=0..}] run scoreboard players set @s ch_effect_vfx_timer 0
+  tag @s add ch.effect.spike.end
 
 #タイマーを動かす
  scoreboard players add @s ch_effect_vfx_timer 1

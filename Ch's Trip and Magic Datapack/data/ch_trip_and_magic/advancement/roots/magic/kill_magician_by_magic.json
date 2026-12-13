@@ -1,0 +1,128 @@
+{
+  "parent": "ch_trip_and_magic:roots/magic/use_magic",
+  "criteria": {
+    "killed_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "entity_tags":{
+                "all_of": [
+                    "ch_tm_trip_mobs_magic_skeleton"
+                ]
+            }
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "expected": true,
+              "id": "#ch_trip_and_magic:nature"
+            }
+          ]
+        }
+      }
+    },
+    "killed_stray": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:stray",
+            "entity_tags":{
+                "all_of": [
+                    "ch_tm_trip_mobs_magic_stray"
+                ]
+            }
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "expected": true,
+              "id": "#ch_trip_and_magic:ice"
+            }
+          ]
+        }
+      }
+    },
+    "killed_bogged": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:bogged",
+            "entity_tags":{
+                "all_of": [
+                    "ch_tm_trip_mobs_magic_bogged"
+                ]
+            }
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "expected": true,
+              "id": "#ch_trip_and_magic:water"
+            }
+          ]
+        }
+      }
+    },
+    "killed_parched": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:parched",
+            "entity_tags":{
+                "all_of": [
+                    "ch_tm_trip_mobs_magic_parched"
+                ]
+            }
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "expected": true,
+              "id": "#ch_trip_and_magic:flame"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.magic.kill_magician_by_magic"
+    },
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "item_model":"trip_magic:hat/nature"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.kill_magician_by_magic.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_bogged",
+      "killed_parched",
+      "killed_skeleton",
+      "killed_stray"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "item_model":"trip_magic:spell_book/lv_3/nature_spell_book"
+      }
+    },
+    "title": {
+      "translate": "advancements.magic.jump_by_gust_burst.title"
+    },
+    "description": {
+      "translate": "advancements.magic.jump_by_gust_burst"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "ch_trip_and_magic:roots/magic/use_lv3_magic",
+  "criteria": {
+    "root": {
+      "trigger": "fall_after_explosion",
+      "conditions": {
+        "cause": {
+            "type": "any_of",
+            "terms": [
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": "wind_charge",
+                        "entity_tags": {
+                            "all_of": [
+                                "ch_tm_gust_burster"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": "armor_stand",
+                        "entity_tags": {
+                            "all_of": [
+                                "ch_tm_gust_burster_blaster"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        "distance": {
+            "y": {
+                "min": 7
+            }
+        }
+      }
+    }
+  }
+}
