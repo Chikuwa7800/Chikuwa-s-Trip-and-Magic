@@ -22,7 +22,7 @@ execute if predicate ch_trip_and_magic:score/used_stick if predicate ch_trip_and
 execute if predicate ch_trip_and_magic:score/used_stick if predicate ch_trip_and_magic:acshident/sneaks if entity @s[tag=!ch_trip_and_magic_wakame_sword_jump_attack_,tag=!ch_trip_and_magic_wakame_sword_boom_cooldown] if entity @s[predicate=ch_trip_and_magic:magic/wakame/normal] run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/boom/main
 
 #ジャンプアタック
- execute if predicate ch_trip_and_magic:acshident/sneaks if entity @s[predicate=ch_trip_and_magic:magic/wakame/normal,tag=!ch_trip_and_magic_wakame_sword_jump_attack_cooldown] run scoreboard players add @s ch_tm_shift 1
+ execute if predicate ch_trip_and_magic:acshident/sneaks if entity @s[predicate=ch_trip_and_magic:magic/wakame/normal,tag=!ch_trip_and_magic_wakame_sword_jump_attack_cooldown] if score @s ch_tm_magic_mana matches 25.. run scoreboard players add @s ch_tm_shift 1
  #チャージ1
   execute if entity @s[scores={ch_tm_shift=10},tag=!ch_trip_and_magic_wakame_sword_jump_attack_one] if entity @s[predicate=ch_trip_and_magic:magic/wakame/normal] run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/jump_attack/one
  #チャージ完了

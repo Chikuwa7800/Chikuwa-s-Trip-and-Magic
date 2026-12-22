@@ -1,3 +1,6 @@
+execute if entity @s[scores={ch_tm_magic_mana=..24}] run function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/no
+execute if entity @s[scores={ch_tm_magic_mana=..24}] run return run tellraw @s [{"translate":"notice.notenough_mana","color":"dark_red","italic":false},{"text":" ","bold":false,"italic":false,"underlined":false},{"translate":"notice.required","color":"dark_red","bold":false,"italic":false,"underlined":false},{"text":"25","color":"dark_red","bold":false,"italic":false,"underlined":false}]
+
 effect give @s levitation 1 1 true
 tag @s add ch.advancement.useMagic
 tag @s add ch.advancement.useMagic.wakame3

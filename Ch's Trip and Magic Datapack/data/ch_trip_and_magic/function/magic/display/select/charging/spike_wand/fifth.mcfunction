@@ -1,0 +1,3 @@
+execute unless score @s ch_tm_magic_casting matches ..0 run return run function ch_trip_and_magic:magic/display/show_unusuable {"magic":"ice_spike","cause":"casting"}
+execute unless score @s ch_tm_magic_mana matches 50.. run return run function ch_trip_and_magic:magic/display/show_unusuable {"magic":"ice_spike","cause":"mana"}
+function ch_trip_and_magic:magic/display/show_usuable {"magic":"ice_spike"}

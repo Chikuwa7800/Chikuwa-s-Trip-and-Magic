@@ -1,0 +1,2 @@
+execute unless predicate ch_trip_and_magic:acshident/sneaks run return run function ch_trip_and_magic:magic/display/select/not_charging/evoker_wand/attack
+execute if predicate ch_trip_and_magic:acshident/sneaks run function ch_trip_and_magic:magic/display/select/not_charging/evoker_wand/defense

@@ -1,0 +1,3 @@
+execute unless predicate ch_trip_and_magic:acshident/sneaks run function ch_trip_and_magic:magic/display/select/not_charging/wakame/divalg
+execute if predicate ch_trip_and_magic:acshident/sneaks if entity @s[tag=!ch_trip_and_magic_wakame_sword_jump_attack_,tag=!ch_trip_and_magic_wakame_sword_boom_cooldown,tag=!ch_trip_and_magic_wakame_sword_jump_attack_one] run function ch_trip_and_magic:magic/display/select/not_charging/wakame/shock
+execute if predicate ch_trip_and_magic:acshident/sneaks if entity @s[tag=ch_trip_and_magic_wakame_sword_jump_attack_] run function ch_trip_and_magic:magic/display/select/not_charging/wakame/jump

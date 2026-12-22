@@ -1,2 +1,3 @@
-title @s actionbar [{"translate":"notice.mana","color":"white","italic":false,font:"default"},{"score":{"name":"*","objective":"ch_tm_magic_mana"},"color":"green","italic":false,font:"default"},{"text":"/","color":"gray","italic":false,font:"default"},{"score":{"name":"*","objective":"ch_tm_magic_mana_max"},"color":"green",font:"default"}]
-
+execute if entity @s[tag=ch_tm_spell_charging] run return run function ch_trip_and_magic:magic/display/select/charging/_select
+execute if entity @s[tag=ch_tm_spikes_charging] run return run function ch_trip_and_magic:magic/display/select/charging/spike_wand/_select
+function ch_trip_and_magic:magic/display/select/not_charging/_select

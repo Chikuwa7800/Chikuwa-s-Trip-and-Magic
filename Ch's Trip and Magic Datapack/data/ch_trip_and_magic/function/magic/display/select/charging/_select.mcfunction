@@ -1,0 +1,5 @@
+execute if entity @s[tag=ch_tm_spell_charging,tag=!ch_tm_spell_charged_lv2,tag=!ch_tm_spell_charged_lv3,tag=!ch_tm_spell_charged_lv4,tag=!ch_tm_spell_charged_lv5] run return run function ch_trip_and_magic:magic/display/select/not_charging/spellbook/_select
+execute if entity @s[tag=ch_tm_spell_charged_lv2,tag=ch_tm_spell_charging] run return run function ch_trip_and_magic:magic/display/select/charging/lv2/_select
+execute if entity @s[tag=ch_tm_spell_charged_lv3,tag=ch_tm_spell_charging] run return run function ch_trip_and_magic:magic/display/select/charging/lv3/_select
+execute if entity @s[tag=ch_tm_spell_charged_lv4,tag=ch_tm_spell_charging] run return run function ch_trip_and_magic:magic/display/select/charging/lv4/_select
+execute if entity @s[tag=ch_tm_spell_charged_lv5,tag=ch_tm_spell_charging] run return run function ch_trip_and_magic:magic/display/select/charging/lv5/_select

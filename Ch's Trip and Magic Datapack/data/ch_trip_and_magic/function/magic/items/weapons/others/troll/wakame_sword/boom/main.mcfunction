@@ -1,3 +1,6 @@
+execute if entity @s[scores={ch_tm_magic_mana=..4}] run function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/no
+execute if entity @s[scores={ch_tm_magic_mana=..4}] run return run tellraw @s [{"translate":"notice.notenough_mana","color":"dark_red","italic":false},{"text":" ","bold":false,"italic":false,"underlined":false},{"translate":"notice.required","color":"dark_red","bold":false,"italic":false,"underlined":false},{"text":"5","color":"dark_red","bold":false,"italic":false,"underlined":false}]
+
 tag @s add ch_trip_and_magic_wakame_sword_boom
 tag @s add ch_trip_and_magic_wakame_sword_boom_cooldown
 tag @s add ch.advancement.useMagic

@@ -1,0 +1,4 @@
+execute unless score @s ch_tm_magic_casting matches ..0 run return run return run function ch_trip_and_magic:magic/display/show_unusuable {"magic":"magic.bolt.lv2","cause":"casting"}
+execute if entity @s[tag=ch_tm_magic_screen_cooldown] run return run return run function ch_trip_and_magic:magic/display/show_unusuable {"magic":"magic.bolt.lv2","cause":"cooltime"}
+execute unless score @s ch_tm_magic_mana matches 10.. run return run return run function ch_trip_and_magic:magic/display/show_unusuable {"magic":"magic.bolt.lv2","cause":"mana"}
+function ch_trip_and_magic:magic/display/show_usuable {"magic":"magic.bolt.lv2"}

@@ -1,3 +1,6 @@
+execute if entity @s[scores={ch_tm_magic_mana=..9}] run function ch_trip_and_magic:magic/items/weapons/wands/magic_staff/no
+execute if entity @s[scores={ch_tm_magic_mana=..9}] run return run tellraw @s [{"translate":"notice.notenough_mana","color":"dark_red","italic":false},{"text":" ","bold":false,"italic":false,"underlined":false},{"translate":"notice.required","color":"dark_red","bold":false,"italic":false,"underlined":false},{"text":"10","color":"dark_red","bold":false,"italic":false,"underlined":false}]
+
 playsound entity.player.splash.high_speed player @a ~ ~ ~ 1 1
 playsound entity.player.splash player @a ~ ~ ~ 1 0.5
 tag @s add ch.advancement.useMagic
