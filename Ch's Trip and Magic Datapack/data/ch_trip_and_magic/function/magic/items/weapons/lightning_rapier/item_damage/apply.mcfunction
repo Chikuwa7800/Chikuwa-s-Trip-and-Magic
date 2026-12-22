@@ -1,1 +1,0 @@
-item modify entity @s weapon.mainhand {type:"set_damage",damage:1,add:true}

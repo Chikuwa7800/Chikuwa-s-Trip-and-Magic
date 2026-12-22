@@ -2,7 +2,8 @@ advancement revoke @s only ch_trip_and_magic:magic/attacked_lightning_rapier
 tag @s add ch.advancement.useMagic
 tag @s add ch.advancement.useMagic.bolt_attack
 tag @s add ch_tm_magic_lightning_rapier_pl
-function ch_trip_and_magic:magic/items/weapons/lightning_rapier/item_damage/start {"amount": 5}
+execute if predicate ch_trip_and_magic:magic/lightning_rapier_normal_mainhand run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/item_damage/start {"amount": 5}
+execute if predicate ch_trip_and_magic:magic/lightning_rapier_normal_offhand run function ch_trip_and_magic:magic/items/weapons/lightning_rapier/item_damage/start_offhand {"amount": 5}
 function ch_trip_and_magic:magic/items/weapons/lightning_rapier/over_heat
 execute anchored eyes positioned ^ ^ ^0.0001 positioned ~-0.125 ~-0.125 ~-0.125 as @e[dx=0,type=!#ch_trip_and_magic:cannot_hurt_entities,tag=!ch_tm_magic_lightning_rapier_pl] positioned ~-0.75 ~-0.75 ~-0.75 if entity @s[dx=0] run tag @s add ch_tm_magic_lightning_rapier_tick
 execute anchored eyes positioned ^ ^ ^0.25 positioned ~-0.125 ~-0.125 ~-0.125 as @e[dx=0,type=!#ch_trip_and_magic:cannot_hurt_entities,tag=!ch_tm_magic_lightning_rapier_pl] positioned ~-0.75 ~-0.75 ~-0.75 if entity @s[dx=0] run tag @s add ch_tm_magic_lightning_rapier_tick

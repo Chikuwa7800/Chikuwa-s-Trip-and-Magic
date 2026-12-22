@@ -1,12 +1,6 @@
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_1] positioned ~ ~-1 ~ run summon evoker_fangs ^ ^ ^2 {Tags:["ch_tm_fangs_staff_defense_fang","ch_tm_fangs_staff_defense_fang_inside","ch_tm_fangs_staff_defense_fang_inside_1"]}
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_2] positioned ~ ~-1 ~ run summon evoker_fangs ^ ^ ^2 {Tags:["ch_tm_fangs_staff_defense_fang","ch_tm_fangs_staff_defense_fang_inside","ch_tm_fangs_staff_defense_fang_inside_2"]}
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_3] positioned ~ ~-1 ~ run summon evoker_fangs ^ ^ ^2 {Tags:["ch_tm_fangs_staff_defense_fang","ch_tm_fangs_staff_defense_fang_inside","ch_tm_fangs_staff_defense_fang_inside_3"]}
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_4] positioned ~ ~-1 ~ run summon evoker_fangs ^ ^ ^2 {Tags:["ch_tm_fangs_staff_defense_fang","ch_tm_fangs_staff_defense_fang_inside","ch_tm_fangs_staff_defense_fang_inside_4"]}
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_5] positioned ~ ~-1 ~ run summon evoker_fangs ^ ^ ^2 {Tags:["ch_tm_fangs_staff_defense_fang","ch_tm_fangs_staff_defense_fang_inside","ch_tm_fangs_staff_defense_fang_inside_5"]}
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_1] positioned ~ ~-1 ~ positioned ^ ^ ^2 run tp @n[type=evoker_fangs,tag=ch_tm_fangs_staff_defense_fang_inside_1,tag=!ch_tm_fangs_staff_defense_aftertp] ~ ~ ~ ~90 ~
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_2] positioned ~ ~-1 ~ positioned ^ ^ ^2 run tp @n[type=evoker_fangs,tag=ch_tm_fangs_staff_defense_fang_inside_2,tag=!ch_tm_fangs_staff_defense_aftertp] ~ ~ ~ ~90 ~
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_3] positioned ~ ~-1 ~ positioned ^ ^ ^2 run tp @n[type=evoker_fangs,tag=ch_tm_fangs_staff_defense_fang_inside_3,tag=!ch_tm_fangs_staff_defense_aftertp] ~ ~ ~ ~90 ~
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_4] positioned ~ ~-1 ~ positioned ^ ^ ^2 run tp @n[type=evoker_fangs,tag=ch_tm_fangs_staff_defense_fang_inside_4,tag=!ch_tm_fangs_staff_defense_aftertp] ~ ~ ~ ~90 ~
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker_5] positioned ~ ~-1 ~ positioned ^ ^ ^2 run tp @n[type=evoker_fangs,tag=ch_tm_fangs_staff_defense_fang_inside_5,tag=!ch_tm_fangs_staff_defense_aftertp] ~ ~ ~ ~90 ~
-execute if entity @s[tag=ch_tm_fangs_staff_defense_marker] run tag @e[type=evoker_fangs,tag=!ch_tm_fangs_staff_defense_fang,limit=5,sort=nearest] add ch_tm_fangs_staff_defense_aftertp
+execute rotated ~ 0 positioned ^ ^ ^2 run function ch_trip_and_magic:magic/magic_temp/others/fangs/defense/check_summon {"Warmup":1,"angle":0}
+execute rotated ~72 0 positioned ^ ^ ^2 run function ch_trip_and_magic:magic/magic_temp/others/fangs/defense/check_summon {"Warmup":1,"angle":72}
+execute rotated ~144 0 positioned ^ ^ ^2 run function ch_trip_and_magic:magic/magic_temp/others/fangs/defense/check_summon {"Warmup":1,"angle":144}
+execute rotated ~216 0 positioned ^ ^ ^2 run function ch_trip_and_magic:magic/magic_temp/others/fangs/defense/check_summon {"Warmup":1,"angle":216}
+execute rotated ~288 0 positioned ^ ^ ^2 run function ch_trip_and_magic:magic/magic_temp/others/fangs/defense/check_summon {"Warmup":1,"angle":288}
 function ch_trip_and_magic:magic/magic_temp/others/fangs/defense/summon_fangs_outside
