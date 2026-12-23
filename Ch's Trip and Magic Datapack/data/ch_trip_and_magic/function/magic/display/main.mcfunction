@@ -1,3 +1,5 @@
-execute if entity @s[tag=ch_tm_spell_charging] run return run function ch_trip_and_magic:magic/display/select/charging/_select
-execute if entity @s[tag=ch_tm_spikes_charging] run return run function ch_trip_and_magic:magic/display/select/charging/spike_wand/_select
+execute if entity @s[tag=ch_tm_spell_charging] if predicate ch_trip_and_magic:magic/spell_book/_has_mainhand run return run function ch_trip_and_magic:magic/display/select/charging/_select
+execute if entity @s[tag=ch_tm_spikes_charging] if predicate ch_trip_and_magic:magic/spikes_wand_mainhand run return run function ch_trip_and_magic:magic/display/select/charging/spike_wand/_select
+execute if entity @s[tag=ch_tm_spell_charging] if predicate ch_trip_and_magic:magic/spell_book/_has_offhand run return run function ch_trip_and_magic:magic/display/select/charging/_select
+execute if entity @s[tag=ch_tm_spikes_charging] if predicate ch_trip_and_magic:magic/spikes_wand_offhand run return run function ch_trip_and_magic:magic/display/select/charging/spike_wand/_select
 function ch_trip_and_magic:magic/display/select/not_charging/_select

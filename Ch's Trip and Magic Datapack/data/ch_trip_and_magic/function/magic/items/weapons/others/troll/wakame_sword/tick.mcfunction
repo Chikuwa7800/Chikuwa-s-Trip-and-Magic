@@ -9,10 +9,10 @@ execute if entity @s[tag=ch_trip_and_magic_wakame_sword_dive] positioned over mo
 execute if entity @s[tag=ch_trip_and_magic_wakame_sword_dive] positioned over motion_blocking positioned ~ ~0.25 ~ run particle splash ^0.25 ^ ^-0. 0.025 0 0.025 0.5 10 force
 execute if entity @s[tag=ch_trip_and_magic_wakame_sword_dive] positioned over motion_blocking positioned ~ ~0.25 ~ run particle splash ^-0.25 ^ ^-0.5 0.025 0 0.025 0.5 10 force
 
-execute as @a[tag=ch_trip_and_magic_wakame_sword_dive] at @s if block ~ ~1.5 ~ #ch_trip_and_magic:no_collision_exclude_water run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/diving/end
-execute as @a[tag=ch_trip_and_magic_wakame_sword_dive,scores={ch_tm_tick=100..}] at @s run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/diving/end
+execute if entity @s[tag=ch_trip_and_magic_wakame_sword_dive] if block ~ ~1.5 ~ #ch_trip_and_magic:no_collision_exclude_water run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/diving/end
+execute if entity @s[tag=ch_trip_and_magic_wakame_sword_dive,scores={ch_tm_tick=100..}] run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/diving/end
 
-scoreboard players add @a[tag=ch_trip_and_magic_wakame_sword_dive,scores={ch_tm_tick=..100}] ch_tm_tick 1
+scoreboard players add @s[tag=ch_trip_and_magic_wakame_sword_dive,scores={ch_tm_tick=..100}] ch_tm_tick 1
 
 #衝撃波
 #失敗
@@ -36,17 +36,6 @@ execute if predicate ch_trip_and_magic:score/used_stick if predicate ch_trip_and
 scoreboard players add @s[tag=ch_trip_and_magic_wakame_sword_jump_attack_2_main,scores={ch_tm_wakame_jump=..32}] ch_tm_wakame_jump 1
 
 execute if entity @s[tag=ch_trip_and_magic_wakame_sword_jump_attack_2_main] run function ch_trip_and_magic:magic/items/weapons/others/troll/wakame_sword/jump_attack/main
-
-
-
-
-
-
-
-
-
-
-
 
 
 #準備中...

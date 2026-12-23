@@ -68,6 +68,20 @@
                     ]
                    }
             }
+        ],
+        "attributes": [
+            {
+                "id": "minecraft:temp",
+                "attribute": "safe_fall_distance",
+                "amount": 2,
+                "operation": "add_value"
+            },
+            {
+                "id": "minecraft:temp",
+                "attribute": "fall_damage_multiplier",
+                "amount": -0.5,
+                "operation": "add_value"
+            }
         ]
     }
 }
