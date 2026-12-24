@@ -68,6 +68,7 @@
  scoreboard objectives add ch_tm_magic_dive_cooldown dummy
  scoreboard objectives add ch_tm_magic_boom_cooldown dummy
  scoreboard objectives add ch_tm_magic_jump_attack_cooldown dummy
+ scoreboard objectives add ch_tm_wakame_dive_main dummy
  scoreboard objectives add ch_tm_wakame_jump dummy
  #scoreboard objectives add ch_tm_wakame_red_wakamequake dummy
  #scoreboard objectives add ch_tm_magic_wakame_quake dummy

@@ -22,4 +22,4 @@ tag @s remove ch_trip_and_magic_wakame_sword_dive_c
 tag @s remove ch_trip_and_magic_wakame_sword_dive_s
 tag @s remove ch_trip_and_magic_wakame_sword_dive_a
 
-scoreboard players set @s ch_tm_tick 0
+scoreboard players set @s ch_tm_wakame_dive_main 0
