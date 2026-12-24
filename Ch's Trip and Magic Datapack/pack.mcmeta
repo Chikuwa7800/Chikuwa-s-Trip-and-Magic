@@ -1,6 +1,7 @@
 {
 	"pack": {
 		"description": "Now, where should we go next?",
-		"pack_format": 129.0
+		"min_format": 129.0,
+		"max_format": 129.0
 	}
 }
