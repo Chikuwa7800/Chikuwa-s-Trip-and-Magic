@@ -1,8 +1,9 @@
 {
-	
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "trip_magic:item/_vfx/heat_wave",
-		"particle": "trip_magic:item/_vfx/heat_wave"
+		"0": "trip_magic:item/_vfx/heat_wave_inside",
+		"particle": "trip_magic:item/_vfx/heat_wave_inside"
 	},
 	"elements": [
 		{
@@ -159,6 +160,7 @@
 		{
 			"name": "group",
 			"origin": [8, 8, 8],
+			"scope": 0,
 			"color": 0,
 			"children": [
 				0,
@@ -168,6 +170,7 @@
 				{
 					"name": "group",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [4, 5, 6, 7]
 				}
@@ -176,6 +179,7 @@
 		{
 			"name": "group",
 			"origin": [8, 8, 8],
+			"scope": 0,
 			"color": 0,
 			"children": [
 				8,
@@ -185,6 +189,7 @@
 				{
 					"name": "group",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [12, 13, 14, 15]
 				}
