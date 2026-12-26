@@ -266,7 +266,7 @@
     "item.spike_wand": "Ice Spike Wand",
     "item.wood_wand": "Wood Wand Handle",
     "item_lore.magic_crafting_table.up": "A magical compounding workbench",
-    "item_lore.magic_crafting_table.down": "You can create magic items using special synthesis methods with this",
+    "item_lore.magic_crafting_table.down": "Can create magic items using special synthesis methods with this",
     "item_lore.magic_staff": "This staff can increase max mana and mana recovery",
     "item_lore.fang_staff": "Staff of Evoker Fangs",
     "item_lore.spell_book.up": " Magic are containing in this spellbook",

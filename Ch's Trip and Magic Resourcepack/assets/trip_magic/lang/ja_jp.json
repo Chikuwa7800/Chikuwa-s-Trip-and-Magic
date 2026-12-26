@@ -277,7 +277,7 @@
     "item_lore.magic_core.mana_max_up": "今はMPの最大量が上がるようになっている",
     "item_lore.magic_core.mana_add_up": "今はMPの回復量が上がるようになっている",
     "item_lore.knife.flint.up": "打製石器",
-    "item_lore.knife.flint.down": "何故か攻撃した相手を燃やせる",
+    "item_lore.knife.flint.down": "攻撃した相手を炎上させる",
     "item_lore.wakame_sword_up": "ワカメを10倍圧縮して作られた剣",
     "item_lore.wakame_sword_mid": "10倍圧縮したせいか",
     "item_lore.wakame_sword_down": "10回ダメージを敵に与えるとおかしくなる(未実装)",

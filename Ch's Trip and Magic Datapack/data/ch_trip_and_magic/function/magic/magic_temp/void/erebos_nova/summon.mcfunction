@@ -1,5 +1,5 @@
 tag @s add ch_tm_magic_erebos_pl
-playsound trip_magic:magic.void.erebos_nova.start player @a ~ ~ ~ 2 0
+playsound trip_magic:magic.void.erebos_nova.start player @a ~ ~ ~ 3 0
 execute rotated 0 0 positioned ~ ~ ~ summon block_display run function ch_trip_and_magic:magic/magic_temp/void/erebos_nova/abyss_init_center
 execute rotated 40 20 positioned ~ ~ ~2 summon block_display run function ch_trip_and_magic:magic/magic_temp/void/erebos_nova/abyss_init
 execute rotated 60 30 positioned ~ ~ ~-2 summon block_display run function ch_trip_and_magic:magic/magic_temp/void/erebos_nova/abyss_init

@@ -38,5 +38,10 @@
         }
       }
     }
+  },
+  "rewards": {
+    "recipes": [
+      "ch_trip_and_magic:magic/magic_staff/elder_wizard"
+    ]
   }
 }
