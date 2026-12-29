@@ -52,14 +52,14 @@
                   }
                 ],
                 "minimum_attack_charge":0.5,
-                "max_stack_size":1,
                 "minecraft:attack_animation": {
                   "type": "stab",
                   "duration": 12
                 },
                 "minecraft:item_model": "trip_magic:magic_weapons/lightning_rapier",
                 "minecraft:rarity": "uncommon",
-                "minecraft:weapon": {
+                "max_stack_size":1,
+"minecraft:weapon": {
                   "item_damage_per_attack": 0
                 },
                 "minecraft:tool": {

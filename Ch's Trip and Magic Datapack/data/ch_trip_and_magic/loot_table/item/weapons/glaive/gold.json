@@ -68,7 +68,8 @@
       "minecraft:repairable": {
         "items": "gold_ingot"
       },
-      "minecraft:weapon": {
+      "max_stack_size":1,
+"minecraft:weapon": {
         "item_damage_per_attack": 1,
         "disable_blocking_for_seconds": 0
       },

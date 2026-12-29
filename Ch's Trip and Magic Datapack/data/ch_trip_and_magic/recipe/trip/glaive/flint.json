@@ -14,7 +14,7 @@
     ]
   },
   "result": {
-    "id": "minecraft:diamond_pickaxe",
+    "id": "minecraft:clock",
     "components": {
       "minecraft:enchantments": {
         "minecraft:fire_aspect": 1
@@ -98,7 +98,8 @@
       "minecraft:repairable": {
         "items": "minecraft:flint"
       },
-      "minecraft:weapon": {
+      "max_stack_size":1,
+"minecraft:weapon": {
         "item_damage_per_attack": 1,
         "disable_blocking_for_seconds": 0
       },

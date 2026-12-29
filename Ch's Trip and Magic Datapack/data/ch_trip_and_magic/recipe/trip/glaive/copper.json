@@ -12,7 +12,7 @@
     ]
   },
   "result": {
-    "id": "minecraft:diamond_pickaxe",
+    "id": "minecraft:clock",
     "components": {
       "minecraft:item_name": {
         "translate": "item.material.copper",
@@ -71,7 +71,8 @@
       "minecraft:repairable": {
         "items": "copper_ingot"
       },
-      "minecraft:weapon": {
+      "max_stack_size":1,
+"minecraft:weapon": {
         "item_damage_per_attack": 1,
         "disable_blocking_for_seconds": 0
       },
