@@ -44,3 +44,4 @@ execute as @n[tag=aj.chain_blast.root] at @s run playsound entity.zombie.break_w
 execute as @n[tag=aj.chain_blast.root] at @s run playsound trip_magic:entity.ginunga.chain_blast hostile @a ~ ~ ~ 1 1
 
 execute as @n[tag=aj.chain_blast.root] at @s as @e[distance=..3] at @s run damage @s 15 ch_trip_and_magic:entity/ginunga/chain_blast.blast at ~ ~-0.25 ~
+execute at @n[tag=aj.chain_blast.root] at @s as @e[distance=..3] run function ch_trip_and_magic:magic/effect/abyss/start {"time":5}

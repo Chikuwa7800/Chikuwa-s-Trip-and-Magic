@@ -1,3 +1,3 @@
 tag @s add ch.posteffect.overlayIce
-scoreboard players reset @s ch_effect.posteffect.vinetteIce
+scoreboard players reset @s ch_effect.posteffect.overlayIce
 posteffect add @s trip_magic:color_overlay/ice
